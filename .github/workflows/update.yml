@@ -1,6 +1,6 @@
 name: Update Slovak calendar feed
 
-on:
+'on':
   workflow_dispatch:
   schedule:
     - cron: "23 4 1 * *"

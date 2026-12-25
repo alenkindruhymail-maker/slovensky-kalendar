@@ -64,30 +64,9 @@ def slovak_holidays(year, items):
     add_day(items, easter + timedelta(days=1), "Veľkonočný pondelok", "Slovenské sviatky", "Deň pracovného pokoja.")
 
     memorial = [
-        (3, 6, "Deň obetí pandémie COVID-19"),
-        (3, 25, "Deň zápasu za ľudské práva"),
-        (4, 13, "Deň nespravodlivo stíhaných"),
         (5, 1, "Deň pristúpenia Slovenskej republiky k Európskej únii"),
-        (5, 4, "Výročie úmrtia M. R. Štefánika"),
-        (6, 7, "Výročie Memoranda národa slovenského"),
-        (6, 21, "Deň odchodu okupačných vojsk sovietskej armády"),
-        (6, 24, "Deň pamiatky obetí komunistického režimu"),
-        (7, 5, "Deň Slovákov žijúcich v zahraničí"),
-        (7, 17, "Výročie Deklarácie o zvrchovanosti Slovenskej republiky"),
-        (8, 4, "Deň Matice slovenskej"),
-        (8, 10, "Deň obetí banských nešťastí"),
-        (8, 21, "Deň obetí okupácie Česko-Slovenska v roku 1968"),
+        (8, 4, "Deň Matice Slovenskej"),
         (9, 9, "Deň obetí holokaustu a rasového násilia"),
-        (9, 18, "Deň štátnej vlajky Slovenskej republiky"),
-        (9, 19, "Deň vzniku Slovenskej národnej rady"),
-        (9, 22, "Deň boja proti nenávistným prejavom na deťoch"),
-        (10, 6, "Deň hrdinov Karpatsko-duklianskej operácie"),
-        (10, 12, "Deň samizdatu"),
-        (10, 27, "Deň černovskej tragédie"),
-        (10, 29, "Deň narodenia Ľudovíta Štúra"),
-        (10, 30, "Výročie Deklarácie slovenského národa"),
-        (10, 31, "Deň reformácie"),
-        (12, 30, "Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu"),
     ]
     for month, day, name in memorial:
         add_day(items, date(year, month, day), name, "Pamätné dni", "Pamätný deň Slovenskej republiky; nie je automaticky dňom pracovného pokoja.")

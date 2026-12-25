@@ -92,6 +92,95 @@ def slovak_holidays(year, items):
     for month, day, name in memorial:
         add_day(items, date(year, month, day), name, "Pamätné dni", "Pamätný deň Slovenskej republiky; nie je automaticky dňom pracovného pokoja.")
 
+
+def add_period(items, start_day, end_day, title, category, description=""):
+    """Add an all-day period; end_day is exclusive."""
+    items.append(("period", start_day, end_day - timedelta(days=1), title, category, description))
+
+def folk_traditions(year, items):
+    """Recurring folk customs with geographic and historical qualifications."""
+    easter = easter_sunday(year)
+    shrove = easter - timedelta(days=47)
+    city = "Prameň: Visit Trenčín – Ľudové zvyky a obyčaje v meste Trenčín (https://visit.trencin.sk/ludove-zvyky-a-obycaje-v-meste-trencin/)."
+    regional = "Prameň: Trenčianske osvetové stredisko – Fašiangy (https://www.tnos.sk/hlavna-stranka/metodika/zvyky-a-tradicie/fasiangy.html)."
+    status = "Historický ľudový zvyk; záznam nepotvrdzuje každoročné súčasné verejné podujatie."
+
+    def fixed(month, day, title, detail, scope="Slovensko", source="širšia slovenská tradícia"):
+        ref = city if source == "Trenčín" else regional if source == "Trenčiansky región" else ""
+        add_day(items, date(year, month, day), title, "Ľudové tradície",
+                f"{detail} Rozsah: {scope}. {status} {ref}")
+
+    fixed(1,1,"Nový rok – prvý hosť a vinše","Prvý návštevník domu sa považoval za znamenie budúcej prosperity; zaužívané boli novoročné vinše a predpovede.")
+    fixed(1,6,"Traja králi – koledovanie a požehnanie domov","Koledníci navštevovali domácnosti, spievali a žehnali domy; nad dvere sa písali iniciály G+M+B a rok.")
+    fixed(2,2,"Hromnice","Sviečky sa svätili a uchovávali v domácnostiach; zapaľovali sa pri búrkach a nebezpečenstve. Deň sprevádzali pranostiky.")
+    fixed(2,3,"Sv. Blažej","Sviatok sa spájal s požehnaním a prosbou o ochranu pred chorobami hrdla.")
+    fixed(2,24,"Sv. Matej","V pranostikách sa sledovalo počasie a znamenia blížiacej sa jari.")
+    fixed(3,12,"Sv. Gregor","Tradičný jarný medzník; v niektorých oblastiach sa spájal s jarnými piesňami a koledovaním.")
+    fixed(3,19,"Sv. Jozef","Náboženský sviatok, ktorý v ľudovom kalendári slúžil aj ako znak prichádzajúcej jari.")
+    fixed(3,25,"Zvestovanie Pána","Sviatok sa v tradičnom kalendári spájal s pozorovaním jarného počasia a poľnohospodárskej sezóny.")
+    fixed(4,23,"Predvečer sv. Juraja – jarné ohne","V niektorých lokalitách sa zapaľovali jarné ohne a konali sezónne obrady na ochranu polí a dobytka.","Niektoré lokality Trenčianska; konkrétna obecná prax si vyžaduje overenie","Trenčiansky región")
+    fixed(4,24,"Sv. Juraj – vyháňanie dobytka na pašu","Prvé vyháňanie dobytka na pašu sprevádzali ochranné úkony a pranostiky o počasí, zdraví zvierat a mliečnej úžitkovosti.","Trenčiansky región a širšie Slovensko","Trenčiansky región")
+    fixed(4,30,"Stavanie májov","Mladí muži stavali ozdobené stromy na námestiach a pred domami slobodných dievčat; stužky symbolizovali mladosť, dvorenie a plodnosť.","Trenčiansky región a širšie Slovensko","Trenčiansky región")
+    fixed(5,1,"Máje","Májové stromy sa zdobili a strážili; oslavy sprevádzali spev, tanec a spoločenské stretnutia.")
+    fixed(5,15,"Sv. Žofia","Pranostiky spájali tento deň s chladom a jarnými mrazmi; sledovalo sa počasie dôležité pre úrodu.")
+    fixed(5,25,"Sv. Urban","Patrón vinohradníkov; sviatok sa spájal s ochranou vinohradov a nádejou na dobrú úrodu hrozna.")
+    fixed(5,31,"Váľanie májov","Májové stromy sa skladali; v niektorých obciach sa udalosť spájala s muzikou, tancom a občerstvením.")
+    fixed(6,8,"Sv. Medard","Pranostiky predpovedali letné počasie podľa dažďa a jeho trvania.")
+    fixed(6,21,"Letný slnovrat – ľudové sezónne zvyky","Najdlhší deň roka bol sezónnym medzníkom spájaným so slnkom, vegetáciou a plodnosťou.")
+    fixed(6,23,"Predvečer sv. Jána – jánske ohne","Zapaľovali sa ohne, spievalo a tancovalo; zbierali sa liečivé a ochranné byliny a vykonávali ľúbostné veštby. V Kubrej sú doložené stretnutia na Pažiti a pálenie zdošiek.","Kubrá a širší Trenčiansky región","Trenčín")
+    fixed(6,24,"Sv. Ján Krstiteľ – jánske zvyky","Pokračovali tradície ohňa, vody a bylín; úkony symbolicky podporovali zdravie, ochranu a plodnosť.")
+    fixed(6,29,"Sv. Peter a Pavol","Sviatok slúžil ako orientačný bod poľnohospodárskeho kalendára a sprevádzali ho pranostiky.")
+    fixed(7,5,"Sv. Cyril a Metod – ľudové a cirkevné tradície","Cirkevný a kultúrny sviatok spojený s vierozvestcami a slovanským kultúrnym dedičstvom.")
+    fixed(7,25,"Sv. Jakub","V tradičnom kalendári sa sledovali poľnohospodárske práce a počasie.")
+    fixed(7,26,"Sv. Anna","Sezónny medzník spájaný s dozrievaním plodín a blížiacou sa žatvou.")
+    fixed(8,15,"Nanebovzatie Panny Márie – požehnávanie bylín","V širšej slovenskej tradícii sa na tento sviatok niekde žehnali byliny a kvety.")
+    fixed(9,8,"Mariánske hody – Trenčianske farské hody","Patrocínium historického farského kostola Narodenia Panny Márie v Trenčíne. Hodový kontext zahŕňal slávnostné jedlá, rodinné návštevy, hudbu a spoločenské stretnutia. Súčasný farský program treba odlišovať od historických dedinských zvykov.","Trenčín – Staré Mesto, Mariánske námestie","Trenčín")
+    fixed(9,8,"Narodenie Panny Márie","Cirkevný sviatok spätý s patrocíniom historického farského kostola v Trenčíne.","Trenčín – Staré Mesto a širšia cirkevná tradícia","Trenčín")
+    fixed(9,15,"Sedembolestná Panna Mária – patrónka Slovenska","Sviatok patrónky Slovenska; významný prvok náboženského a národného dedičstva.")
+    fixed(9,29,"Sv. Michal","Jesenný poľnohospodársky medzník; pranostiky sledovali počasie a blížiaci sa koniec vonkajších prác.")
+    fixed(11,1,"Všetkých svätých – spomienka na zosnulých","Rodiny navštevovali cintoríny, zapaľovali sviece a zdobili hroby.")
+    fixed(11,2,"Dušičky","Deň modlitieb a spomienok na zosnulých príbuzných; na hroboch sa zapaľovali sviece.")
+    fixed(11,11,"Sv. Martin – martinská hus","Pečená hus sa spájala so sviatkom; deň označoval aj sezónny prechod k zimným domácim prácam a pranostikám.")
+    fixed(11,22,"Sv. Cecília","Patrónka hudobníkov; sviatok sa spája s hudbou, spevom a cirkevným dedičstvom.")
+    fixed(11,25,"Sv. Katarína – posledná zábava pred Adventom","V ľudovom kalendári sa spájala s poslednými tanečnými zábavami pred Adventom, dvorením a veštením.")
+    fixed(11,30,"Sv. Ondrej – ľúbostné veštby","Dievčatá veštili budúceho ženícha, napríklad trasením plotov alebo výkladom tvarov vosku či olova vo vode.")
+    fixed(12,4,"Sv. Barbora – barborky","Vetvičky čerešne sa dávali do vody; ak do Vianoc rozkvitli, považovalo sa to za priaznivé znamenie.")
+    fixed(12,6,"Sv. Mikuláš","Mikuláš v sprievode anjela a čerta navštevoval deti; súčasťou boli dary, piesne a mravné napomínanie.")
+    fixed(12,13,"Sv. Lucia – lucijské obchôdzky","Bielo odeté Lucie navštevovali domácnosti; husacím perím symbolicky vymetali nečistotu a choroby. Používal sa cesnak a ďalšie ochranné praktiky.")
+    fixed(12,21,"Sv. Tomáš","Zimný sezónny medzník, s ktorým sa v niektorých tradíciách spájali ochranné zvyky a obmedzenia domácich prác.")
+    fixed(12,24,"Štedrý deň – ochranné a prosperitné zvyky","Pod stôl sa dávala slama; med a cesnak symbolizovali zdravie a ochranu, mince a jedlá hojnosť. Jablká a orechy slúžili na veštenie; časť jedla sa dávala aj zvieratám.")
+    fixed(12,25,"Božie narodenie","Vianočná slávnosť sprevádzaná rodinným jedlom a tradičnými obmedzeniami práce.")
+    fixed(12,26,"Sv. Štefan – návštevy a koledovanie","Deň návštev príbuzných, spevu, tanca a spoločenských stretnutí.")
+    fixed(12,27,"Sv. Ján Evanjelista","Cirkevný sviatok, ku ktorému sa v niektorých oblastiach viazali domáce a hospodárske obyčaje.")
+    fixed(12,28,"Mláďatká","V niektorých slovenských tradíciách sa ovocné stromy symbolicky oväzovali slamou na podporu budúcej úrody.")
+    fixed(12,31,"Silvester – ukončenie roka","Záver roka sprevádzali hostiny, ochranné domáce zvyky a predpovede pre nasledujúci rok.")
+
+    add_period(items,date(year,1,6),shrove+timedelta(days=2),"Fašiangy – obdobie veselíc a obchôdzok","Ľudové tradície","Obdobie od Troch kráľov do Popolcovej stredy. Konali sa plesy, zábavy, svadby, hostiny a maškarné obchôdzky. V Kubrej sú doložené fašánkové perá. Termíny súčasných podujatí sa určujú osobitne. "+regional)
+    add_day(items,shrove-timedelta(days=2),"Fašiangová nedeľa","Ľudové tradície","Vrchol fašiangových osláv s tancom a veselím. V Kubrej je doložená výroba ozdobných fašánkových pier. "+regional)
+    add_day(items,shrove,"Fašiangový utorok – pochovávanie basy","Ľudové tradície","Záverečný fašiangový deň; symbolické pochovávanie basy označovalo koniec tanca a začiatok pôstneho obdobia. "+regional)
+    add_day(items,shrove+timedelta(days=1),"Popolcová streda","Ľudové tradície","Začiatok pôstu a koniec fašiangového obdobia.")
+    add_day(items,easter-timedelta(days=14),"Smrtná nedeľa – vynášanie Moreny","Ľudové tradície","Piata pôstna nedeľa, dva týždne pred Veľkou nocou. Morena predstavovala zimu a smrť; jej vynesenie, utopenie alebo spálenie symbolizovalo odchod zimy a príchod jari.")
+    add_day(items,easter-timedelta(days=7),"Kvetná nedeľa – Letečko","Ľudové tradície","Dievčatá nosili ozdobené zelené vetvičky nazývané Letečko, so stužkami a vajíčkami, spievali jarné piesne a navštevovali domácnosti. Doložené v Trenčianskych Stankovciach a Záblatí. "+city)
+    add_day(items,easter-timedelta(days=3),"Zelený štvrtok","Ľudové tradície","Jedli sa zelené jedlá; po utíchnutí kostolných zvonov sa dodržiavali očistné a ochranné domáce zvyky.")
+    add_day(items,easter-timedelta(days=2),"Veľký piatok – očistná voda","Ľudové tradície","Voda sa v ľudových predstavách spájala s očistou a liečivou silou; deň sprevádzali ochranné a veľkonočné obyčaje.")
+    add_day(items,easter-timedelta(days=1),"Biela sobota – príprava na Veľkú noc","Ľudové tradície","Pripravovali sa veľkonočné jedlá a domácnosti; požehnával sa oheň a voda.")
+    add_day(items,easter,"Veľkonočná nedeľa – požehnávanie jedál","Ľudové tradície","Veľkonočné jedlá sa požehnávali a nasledovalo slávnostné rodinné stolovanie.")
+    add_day(items,easter+timedelta(days=1),"Veľkonočný pondelok – šibačka a oblievačka","Ľudové tradície","Šibačka zdobenými vŕbovými prútmi a oblievačka vodou symbolizovali zdravie, vitalitu, obnovu a plodnosť.")
+    add_day(items,easter+timedelta(days=49),"Turíce – Svätodušné sviatky","Ľudové tradície","Turíce pripadajú na 49. deň po Veľkej noci. Domy, brány a verejné priestory sa zdobili čerstvou zeleňou; staršie zvyky zahŕňali sprievody, spev, tanec a hostiny.")
+
+    add_period(items,date(year,1,6),date(year,3,1),"Priadky – zimné priadky","Ľudové tradície","Ženy sa stretávali pri pradení vlny alebo ľanu; prácu sprevádzali piesne, rozprávanie, dvorenie a spoločenský život. Orientačné obdobie, nie pevný termín.")
+    add_period(items,date(year,3,1),date(year,6,1),"Jarná orba a sejba","Ľudové tradície","Začiatok jarných poľných prác sprevádzali pozorovania počasia, pracovné piesne a ochranné obyčaje. Orientačné sezónne obdobie.")
+    add_period(items,date(year,6,1),date(year,8,1),"Kosenie sena","Ľudové tradície","Spoločné kosenie a sušenie sena sprevádzali pracovné piesne a sezónne zvyky. Orientačné letné obdobie.")
+    add_period(items,date(year,6,1),date(year,7,1),"Zber liečivých bylín","Ľudové tradície","Zbierali sa liečivé a ochranné rastliny, osobitne v období okolo svätojánskej noci. Orientačné obdobie; miestne termíny záviseli od rastlín a počasia.")
+    add_period(items,date(year,8,1),date(year,10,1),"Žatva","Ľudové tradície","Žatva zahŕňala spoločné kosenie obilia, poľné piesne a zhromažďovanie posledných snopov. Orientačné obdobie; termín závisel od úrody a počasia.")
+    add_period(items,date(year,8,1),date(year,10,1),"Dožinky – ďakovanie za úrodu","Ľudové tradície","Z obilia sa uplietol dožinkový veniec, ktorý sa v sprievode odovzdával hospodárovi; nasledovalo pohostenie, spev a tanec. Orientačné obdobie, nie pevný dátum.")
+    add_period(items,date(year,8,1),date(year,10,1),"Posledný snop","Ľudové tradície","Posledný snop sa symbolicky odlišoval od ostatného obilia a spájal sa s plodnosťou a nádejou na hojnú úrodu v ďalšom roku. Orientačné obdobie.")
+    add_period(items,date(year,9,1),date(year,11,1),"Hody – dedinské a farské odpusty","Ľudové tradície","Termín hodov sa odvíja od patróna kostola a líši sa podľa obce alebo farnosti. Zvyčajne zahŕňali slávnostné jedlá, návštevy, hudbu a tanec. Ide iba o orientačné obdobie; presný dátum treba nastaviť pre konkrétnu obec.")
+    add_period(items,date(year,9,1),date(year,11,1),"Oberačky – oberanie hrozna","Ľudové tradície","Zber hrozna a spoločné oslavy v oblastiach s vinohradníckou tradíciou. Orientačné jesenné obdobie; termín závisí od lokality a úrody.")
+    add_period(items,date(year,10,15),date(year,11,1),"Priadky – jesenné priadky","Ľudové tradície","Komunitné stretnutia pri pradení a textilnej práci; sprevádzali ich piesne, príbehy a spoločenský život. Orientačné obdobie druhej polovice októbra.")
+    add_period(items,date(year,10,1),date(year,12,1),"Driapanie peria","Ľudové tradície","Ženy sa stretávali pri driapaní peria; prácu sprevádzali piesne, rozprávanie, žarty a spoločenský život. Orientačné jesenné obdobie.")
+    add_period(items,date(year,10,1),date(year+1,3,1),"Páračky a zimné domáce stretnutia","Ľudové tradície","Spoločná domáca práca a stretnutia počas chladnej časti roka; sprevádzali ich piesne, rozprávanie a ústna tradícia. Orientačné obdobie neskorej jesene a zimy.")
+
 def fold_ical_line(line):
     out, current = [], ""
     for char in line:
@@ -113,6 +202,7 @@ def main():
     items = []
     for year in range(first_year, last_year + 1):
         slovak_holidays(year, items)
+        folk_traditions(year, items)
 
     eph = load("de421.bsp")
     ts = load.timescale()
@@ -154,20 +244,28 @@ def main():
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Slovensko a Mesiac//SK",
              "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Slovensko a Mesiac",
              "X-WR-TIMEZONE:Europe/Bratislava",
-             "X-WR-CALDESC:Slovenské sviatky, pamätné dni, fázy Mesiaca, ročné obdobia a tropické znamenia."]
+             "X-WR-CALDESC:Slovenské sviatky, ľudové tradície, fázy Mesiaca, ročné obdobia a tropické znamenia."]
     stamp = datetime.now(UTC).strftime("%Y%m%dT%H%M%SZ")
     def sort_key(event):
         kind, value = event[0], event[1]
-        if kind == "day":
+        if kind in ("day", "period"):
             return datetime.combine(value, datetime.min.time(), tzinfo=UTC)
         return value
-    for kind, value, title, category, description in sorted(items, key=sort_key):
+    for event in sorted(items, key=sort_key):
+        if event[0] == "period":
+            kind, value, end_value, title, category, description = event
+        else:
+            kind, value, title, category, description = event
+            end_value = None
         uid = str(uuid.uuid5(uuid.NAMESPACE_URL, f"sk-moon-calendar|{kind}|{value.isoformat()}|{title}"))
         lines += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{stamp}",
                   f"SUMMARY:{esc(title)}", f"CATEGORIES:{esc(category)}", f"DESCRIPTION:{esc(description)}"]
         if kind == "day":
             lines += [f"DTSTART;VALUE=DATE:{value.strftime('%Y%m%d')}",
                       f"DTEND;VALUE=DATE:{(value + timedelta(days=1)).strftime('%Y%m%d')}"]
+        elif kind == "period":
+            lines += [f"DTSTART;VALUE=DATE:{value.strftime('%Y%m%d')}",
+                      f"DTEND;VALUE=DATE:{(end_value + timedelta(days=1)).strftime('%Y%m%d')}"]
         else:
             lines += [f"DTSTART:{value.strftime('%Y%m%dT%H%M%SZ')}",
                       f"DTEND:{(value + timedelta(minutes=30)).strftime('%Y%m%dT%H%M%SZ')}"]

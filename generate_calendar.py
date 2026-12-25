@@ -51,7 +51,8 @@ def merge_official_days_with_traditions(items):
     for day, events in grouped.items():
         folk = [event for event in events if event[3] == "Ľudové tradície"]
         official = [event for event in events if event[3] in official_categories]
-        if folk and official:
+        # Keep the three distinct May 1 observances as separate calendar entries.
+        if folk and official and not (day.month == 5 and day.day == 1):
             selected = official + folk
             titles = list(dict.fromkeys(event[2] for event in selected))
             categories = list(dict.fromkeys(event[3] for event in selected))

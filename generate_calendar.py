@@ -36,6 +36,33 @@ def add_instant(items, instant, title, category, description=""):
     items.append(("instant", instant.astimezone(UTC), title, category, description))
 
 
+def official_event_type(event):
+    """Return the specific Slovak legal or calendar classification for an event."""
+    title = event[2]
+    if event[3] == "Pamätné dni":
+        return "Pamätný deň"
+    types = {
+        "Deň vzniku Slovenskej republiky": "Štátny sviatok",
+        "Zjavenie Pána (Traja králi)": "Deň pracovného pokoja",
+        "Veľký piatok": "Deň pracovného pokoja",
+        "Veľkonočný pondelok": "Deň pracovného pokoja",
+        "Sviatok práce": "Deň pracovného pokoja",
+        "Deň víťazstva nad fašizmom": "Štátny sviatok",
+        "Sviatok svätého Cyrila a svätého Metoda": "Štátny sviatok",
+        "Výročie Slovenského národného povstania": "Štátny sviatok",
+        "Deň Ústavy Slovenskej republiky": "Štátny sviatok",
+        "Sedembolestná Panna Mária": "Štátny sviatok",
+        "Deň vzniku samostatného česko-slovenského štátu": "Štátny sviatok",
+        "Sviatok všetkých svätých": "Deň pracovného pokoja",
+        "Deň boja za slobodu a demokraciu": "Štátny sviatok",
+        "Štedrý deň": "Deň pracovného pokoja",
+        "Prvý sviatok vianočný": "Deň pracovného pokoja",
+        "Druhý sviatok vianočný": "Deň pracovného pokoja",
+        "Veľkonočná nedeľa": "Kresťanský sviatok",
+    }
+    return types.get(title, "Sviatok")
+
+
 def merge_official_days_with_traditions(items):
     """Combine same-date folk traditions with official holidays or observance days."""
     official_categories = {"Slovenské sviatky", "Kresťanské sviatky", "Pamätné dni"}
@@ -58,7 +85,10 @@ def merge_official_days_with_traditions(items):
             categories = list(dict.fromkeys(event[3] for event in selected))
             descriptions = []
             for event in selected:
-                label = "Oficiálny sviatok alebo pamätný deň" if event in official else "Ľudová tradícia"
+                if event in official:
+                    label = official_event_type(event)
+                else:
+                    label = "Ľudová tradícia"
                 descriptions.append(f"{label} – {event[2]}: {event[4]}")
             merged.append(("day", day, " / ".join(titles),
                            ", ".join(categories), "\n\n".join(descriptions)))

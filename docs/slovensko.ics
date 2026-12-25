@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Slovensko a Mesiac//SK
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Slovensko a Mesiac
+X-WR-TIMEZONE:Europe/Bratislava
+X-WR-CALDESC:Predbežný feed; bude nahradený automaticky generovaným kalendárom pri prvom spustení workflow.
+BEGIN:VEVENT
+UID:initial-placeholder@slovensko-mesiac
+DTSTAMP:20261225T090000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Prvý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+END:VEVENT
+END:VCALENDAR

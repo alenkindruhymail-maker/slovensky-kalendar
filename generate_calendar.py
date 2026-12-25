@@ -222,7 +222,9 @@ def main():
     def zodiac_index(t):
         apparent_sun = earth.at(t).observe(sun).apparent()
         _, longitude, _ = apparent_sun.frame_latlon(ecliptic_frame)
-        return (longitude.degrees // 30).astype(int)
+        # frame longitude is signed (-180°..+180°); normalize to 0°..360°
+        # before assigning the twelve tropical zodiac sectors.
+        return ((longitude.degrees % 360.0) // 30).astype(int)
     zodiac_index.step_days = 5
     zodiac_names_en = ["Capricorn", "Aquarius", "Pisces", "Aries", "Taurus", "Gemini",
                        "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius"]

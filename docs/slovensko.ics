@@ -5,13 +5,6272 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 X-WR-CALNAME:Slovensko a Mesiac
 X-WR-TIMEZONE:Europe/Bratislava
-X-WR-CALDESC:Predbežný feed; bude nahradený automaticky generovaným kalendárom pri prvom spustení workflow.
+X-WR-CALDESC:Slovenské sviatky, pamätné dni, fázy Mesiaca, ročné obd
+ obia a tropické znamenia.
 BEGIN:VEVENT
-UID:initial-placeholder@slovensko-mesiac
-DTSTAMP:20261225T090000Z
-DTSTART;VALUE=DATE:20261225
-DTEND;VALUE=DATE:20261226
+UID:7c254f82-4673-5621-87f1-a249c78f7550
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260101
+DTEND;VALUE=DATE:20260102
+END:VEVENT
+BEGIN:VEVENT
+UID:5badf220-33fa-570c-aab9-c4c213ddbd36
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260103T100254Z
+DTEND:20260103T103254Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0a7b77fc-5d1c-5cb1-bee4-9c94c6a31234
+DTSTAMP:20261225T092736Z
+SUMMARY:Zjavenie Pána (Traja králi)
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260106
+DTEND;VALUE=DATE:20260107
+END:VEVENT
+BEGIN:VEVENT
+UID:9d3eb028-aa04-512b-83ef-f72697912f08
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260110T154823Z
+DTEND:20260110T161823Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1878ee96-da3f-5051-956b-9876611eaa09
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260118T195158Z
+DTEND:20260118T202158Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3c2e6604-0dfa-5f41-bd33-0efea27b333c
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Scorpio
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260120T014456Z
+DTEND:20260120T021456Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2fac6746-91d6-59df-bfa7-689f57ced35b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260126T044723Z
+DTEND:20260126T051723Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a19b4921-63ea-5162-b102-9598991d5af9
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260201T220914Z
+DTEND:20260201T223914Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d9d1cdc6-bdb4-5b3a-bb18-1dfb290ae8c1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260209T124306Z
+DTEND:20260209T131306Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c3544138-d504-5780-a304-96efcdd26163
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260217T120109Z
+DTEND:20260217T123109Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4c6d4355-c920-5083-a055-5b42ee39578f
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Sagittarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260218T155155Z
+DTEND:20260218T162155Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2a955cae-b86d-5310-ae1c-42d06626d8ef
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260224T122736Z
+DTEND:20260224T125736Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6e475a55-5535-5b95-a472-b032505a3b63
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260303T113753Z
+DTEND:20260303T120753Z
+END:VEVENT
+BEGIN:VEVENT
+UID:518c0800-a86a-5d83-a496-200963d20a16
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí pandémie COVID-19
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260306
+DTEND;VALUE=DATE:20260307
+END:VEVENT
+BEGIN:VEVENT
+UID:f42c6004-aa09-5306-82a1-3382f6d4c0bf
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260311T093830Z
+DTEND:20260311T100830Z
+END:VEVENT
+BEGIN:VEVENT
+UID:04822031-5e7b-5f59-b715-d53b59e990c6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260319T012328Z
+DTEND:20260319T015328Z
+END:VEVENT
+BEGIN:VEVENT
+UID:35effb32-4867-5539-ab78-10784c645ba9
+DTSTAMP:20261225T092736Z
+SUMMARY:Jarná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20260320T144557Z
+DTEND:20260320T151557Z
+END:VEVENT
+BEGIN:VEVENT
+UID:80e2af87-8c96-5bc7-86e6-2cb9aa286fb6
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Capricorn
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260320T144557Z
+DTEND:20260320T151557Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b53e87-9e12-5511-b2ea-c754553924ce
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň zápasu za ľudské práva
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260325
+DTEND;VALUE=DATE:20260326
+END:VEVENT
+BEGIN:VEVENT
+UID:c7df611e-44c8-5ca2-a1bd-23db5c439b74
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260325T191742Z
+DTEND:20260325T194742Z
+END:VEVENT
+BEGIN:VEVENT
+UID:660819d5-befc-533a-beee-2f7d9478da8d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260402T021157Z
+DTEND:20260402T024157Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5449f8c0-c100-5316-b140-6720d46bbd29
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľký piatok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260403
+DTEND;VALUE=DATE:20260404
+END:VEVENT
+BEGIN:VEVENT
+UID:9e5a46df-9a71-5864-a38a-dd4f41db4b2f
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočná nedeľa
+CATEGORIES:Kresťanské sviatky
+DESCRIPTION:Veľkonočná nedeľa.
+DTSTART;VALUE=DATE:20260405
+DTEND;VALUE=DATE:20260406
+END:VEVENT
+BEGIN:VEVENT
+UID:743c149d-ecfa-5395-b89c-60c34c6685ca
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočný pondelok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260406
+DTEND;VALUE=DATE:20260407
+END:VEVENT
+BEGIN:VEVENT
+UID:a4f03cbf-a828-5a2f-8a18-bc8e22d25837
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260410T045139Z
+DTEND:20260410T052139Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f1c368ef-e0e6-517d-a490-030dd709be57
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň nespravodlivo stíhaných
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260413
+DTEND;VALUE=DATE:20260414
+END:VEVENT
+BEGIN:VEVENT
+UID:16a9dd37-40ab-5c07-8df8-98169598a93e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260417T115148Z
+DTEND:20260417T122148Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ffc2c3e9-79a0-53c8-a964-332cb918faac
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aquarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260420T013906Z
+DTEND:20260420T020906Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9a607dfb-d65f-53db-9d27-9ef1804d95f0
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260424T023145Z
+DTEND:20260424T030145Z
+END:VEVENT
+BEGIN:VEVENT
+UID:90b15af8-7b53-50a1-91ec-5115bb856a40
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok práce
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+END:VEVENT
+BEGIN:VEVENT
+UID:9b1f08f6-b6e8-5cca-92e2-4c7952161d4e
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pristúpenia Slovenskej republiky k Európskej únii
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260501
+DTEND;VALUE=DATE:20260502
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0436f4-8f52-56bb-885a-65a8c7618fc1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260501T172310Z
+DTEND:20260501T175310Z
+END:VEVENT
+BEGIN:VEVENT
+UID:652b5a2a-3adb-59dc-ac39-954d2daf315c
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie úmrtia M. R. Štefánika
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260504
+DTEND;VALUE=DATE:20260505
+END:VEVENT
+BEGIN:VEVENT
+UID:1de2437e-61b2-5e7f-8faa-aa9cc145faa3
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň víťazstva nad fašizmom
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Sviatok\; v roku 2026 nie je dňom pracovného pokoja podľa 
+ § 4b zákona č. 241/1993 Z. z.
+DTSTART;VALUE=DATE:20260508
+DTEND;VALUE=DATE:20260509
+END:VEVENT
+BEGIN:VEVENT
+UID:2a02df47-8f2f-5d89-8146-f141e917644b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260509T211027Z
+DTEND:20260509T214027Z
+END:VEVENT
+BEGIN:VEVENT
+UID:98aa2768-4c48-532b-ba89-b039c3a1e16a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260516T200102Z
+DTEND:20260516T203102Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4ccb207a-a16f-53dd-a1d2-a4cd6e5d37b1
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Pisces
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260521T003644Z
+DTEND:20260521T010644Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2c78eb08-0678-58a2-9f32-709e64270264
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260523T111057Z
+DTEND:20260523T114057Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b8c8be4b-5325-510c-9ee4-6c69c0d92291
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260531T084512Z
+DTEND:20260531T091512Z
+END:VEVENT
+BEGIN:VEVENT
+UID:53147554-a24c-5d79-b15b-f63b8135224b
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Memoranda národa slovenského
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260607
+DTEND;VALUE=DATE:20260608
+END:VEVENT
+BEGIN:VEVENT
+UID:358351f6-98a6-5cda-aa87-e5129059956c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260608T100031Z
+DTEND:20260608T103031Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3aa84ead-2c07-5d1b-bb56-1c772768a24c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260615T025410Z
+DTEND:20260615T032410Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d9aa28ca-bbad-5eee-8ff4-db2874abb160
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň odchodu okupačných vojsk sovietskej armády
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260621
+DTEND;VALUE=DATE:20260622
+END:VEVENT
+BEGIN:VEVENT
+UID:f3192148-4e3e-5641-b521-6921388e82a0
+DTSTAMP:20261225T092736Z
+SUMMARY:Letný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20260621T082430Z
+DTEND:20260621T085430Z
+END:VEVENT
+BEGIN:VEVENT
+UID:49c12b66-879f-5705-9adc-5001f3566d5e
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aries
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260621T082430Z
+DTEND:20260621T085430Z
+END:VEVENT
+BEGIN:VEVENT
+UID:be33a91b-af1f-5808-805c-8ac5abdb9236
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260621T215524Z
+DTEND:20260621T222524Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1c6cc27b-4e89-55ef-b992-4dff286637f0
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pamiatky obetí komunistického režimu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260624
+DTEND;VALUE=DATE:20260625
+END:VEVENT
+BEGIN:VEVENT
+UID:657ba9a6-89db-5dcb-a01c-92cae1b8acea
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260629T235641Z
+DTEND:20260630T002641Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3c992112-bbd0-56e1-8344-cc4271cee82a
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok svätého Cyrila a svätého Metoda
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+END:VEVENT
+BEGIN:VEVENT
+UID:c1ae255f-45df-5901-b63a-7a1d4ccdbb14
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Slovákov žijúcich v zahraničí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260705
+DTEND;VALUE=DATE:20260706
+END:VEVENT
+BEGIN:VEVENT
+UID:35605777-361d-5c4e-a05f-efb9504b5d30
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260707T192859Z
+DTEND:20260707T195859Z
+END:VEVENT
+BEGIN:VEVENT
+UID:aa65b6e9-92c2-5ea2-baf2-16b41b43eac8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260714T094336Z
+DTEND:20260714T101336Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1bcdfc7b-06da-5906-b1de-c5d67a60301d
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie o zvrchovanosti Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260717
+DTEND;VALUE=DATE:20260718
+END:VEVENT
+BEGIN:VEVENT
+UID:8557233f-9c02-58fa-a0ae-04f3ad121f38
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260721T110536Z
+DTEND:20260721T113536Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f3813177-a78b-5283-af1d-b7c31ab71a41
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Taurus
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260722T191305Z
+DTEND:20260722T194305Z
+END:VEVENT
+BEGIN:VEVENT
+UID:64e8a528-a9e8-56b7-a8b7-46fdfb522f68
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260729T143543Z
+DTEND:20260729T150543Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a14d7c71-1a97-5739-aacb-c3eff50f60e0
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Matice slovenskej
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260804
+DTEND;VALUE=DATE:20260805
+END:VEVENT
+BEGIN:VEVENT
+UID:32f8207b-d5df-5ca1-a21d-6bbed2705d8f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260806T022129Z
+DTEND:20260806T025129Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0fcdd25c-84f6-5a59-bca6-e5d5b401404f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí banských nešťastí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260810
+DTEND;VALUE=DATE:20260811
+END:VEVENT
+BEGIN:VEVENT
+UID:b58e6eca-256d-561f-8ea7-6899c13e39d6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260812T173644Z
+DTEND:20260812T180644Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e9dff6d8-ee30-5a7c-ae48-f1dd88853997
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260820T024620Z
+DTEND:20260820T031620Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4b04a514-6b0d-58d3-9e6d-93bd55679764
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí okupácie Česko-Slovenska v roku 1968
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260821
+DTEND;VALUE=DATE:20260822
+END:VEVENT
+BEGIN:VEVENT
+UID:ce8d33e3-e592-5f1e-8e6f-e4bf3dab6420
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Gemini
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260823T021848Z
+DTEND:20260823T024848Z
+END:VEVENT
+BEGIN:VEVENT
+UID:468ad18b-6e7e-5299-89c7-c0d67a37349f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260828T041832Z
+DTEND:20260828T044832Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb7c344-ee9a-553b-90d9-a4bbef17d058
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Slovenského národného povstania
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20260829
+DTEND;VALUE=DATE:20260830
+END:VEVENT
+BEGIN:VEVENT
+UID:21db4657-3f19-5021-9483-bd135aee413c
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Ústavy Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+END:VEVENT
+BEGIN:VEVENT
+UID:fed2029e-4a89-560d-b4eb-5a4c1ddd4d93
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260904T075113Z
+DTEND:20260904T082113Z
+END:VEVENT
+BEGIN:VEVENT
+UID:194cb293-1056-5e2f-b983-bfd06d39b07d
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí holokaustu a rasového násilia
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260909
+DTEND;VALUE=DATE:20260910
+END:VEVENT
+BEGIN:VEVENT
+UID:50b2b070-07e8-59c0-b603-3c16f614fe4a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260911T032659Z
+DTEND:20260911T035659Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fad7db0d-b2cc-530b-8687-0e1d8c025f64
+DTSTAMP:20261225T092736Z
+SUMMARY:Sedembolestná Panna Mária
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Sviatok\; v roku 2026 nie je dňom pracovného pokoja podľa 
+ § 4b zákona č. 241/1993 Z. z.
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+END:VEVENT
+BEGIN:VEVENT
+UID:7bf66b60-0680-53a2-a236-6b7933f90c2f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň štátnej vlajky Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260918
+DTEND;VALUE=DATE:20260919
+END:VEVENT
+BEGIN:VEVENT
+UID:05e72394-c126-5fab-bbf5-20dbb979feb8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260918T204346Z
+DTEND:20260918T211346Z
+END:VEVENT
+BEGIN:VEVENT
+UID:703a7500-c80f-53d4-b0ea-2495bf28f3fe
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej národnej rady
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260919
+DTEND;VALUE=DATE:20260920
+END:VEVENT
+BEGIN:VEVENT
+UID:28ef0e35-ee42-5d6f-9f7e-9aec48572d61
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja proti nenávistným prejavom na deťoch
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20260922
+DTEND;VALUE=DATE:20260923
+END:VEVENT
+BEGIN:VEVENT
+UID:a6d0ad74-1253-5d18-9e88-d81356c9e309
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Cancer
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20260923T000513Z
+DTEND:20260923T003513Z
+END:VEVENT
+BEGIN:VEVENT
+UID:062e3393-c106-5890-91a1-21a1c3103496
+DTSTAMP:20261225T092736Z
+SUMMARY:Jesenná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20260923T000513Z
+DTEND:20260923T003513Z
+END:VEVENT
+BEGIN:VEVENT
+UID:205c11a5-2346-59f9-92b9-c0dd37640bf8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20260926T164902Z
+DTEND:20260926T171902Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e7e7e143-da5e-5c2f-a486-bc96bfdd4385
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261003T132503Z
+DTEND:20261003T135503Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9c321928-b064-5c59-913f-fea716f7dbd3
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň hrdinov Karpatsko-duklianskej operácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261006
+DTEND;VALUE=DATE:20261007
+END:VEVENT
+BEGIN:VEVENT
+UID:29907be8-bb33-515d-abe4-2214edc096d8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261010T155005Z
+DTEND:20261010T162005Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0ed43a97-d2a0-595b-9d5f-fc7ff50c28a7
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň samizdatu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261012
+DTEND;VALUE=DATE:20261013
+END:VEVENT
+BEGIN:VEVENT
+UID:7449397d-4c3b-5e90-a8ff-4413a0cf323d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261018T161241Z
+DTEND:20261018T164241Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3e2d981a-e1a9-5b1e-aed4-24f0a9319922
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Leo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20261023T093756Z
+DTEND:20261023T100756Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1f2812dc-f8dd-5e14-b180-17bb21881f88
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261026T041148Z
+DTEND:20261026T044148Z
+END:VEVENT
+BEGIN:VEVENT
+UID:43264445-ee20-54ba-b547-6c7e1e1dd6db
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň černovskej tragédie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261027
+DTEND;VALUE=DATE:20261028
+END:VEVENT
+BEGIN:VEVENT
+UID:adc979cd-4591-5a90-b21e-164d08871cb8
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku samostatného česko-slovenského štátu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20261029
+END:VEVENT
+BEGIN:VEVENT
+UID:baaaf0f3-c0a8-529c-b4bb-b65db4b72748
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň narodenia Ľudovíta Štúra
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+END:VEVENT
+BEGIN:VEVENT
+UID:097914b0-e8cb-5931-90d4-97ab32c3215f
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie slovenského národa
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261030
+DTEND;VALUE=DATE:20261031
+END:VEVENT
+BEGIN:VEVENT
+UID:09d350ac-df06-57ea-8b60-b6e7ef12fba5
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň reformácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20261101
+END:VEVENT
+BEGIN:VEVENT
+UID:b889c6a9-9166-5d44-b5c8-aa4dbc4d6f03
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok všetkých svätých
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+END:VEVENT
+BEGIN:VEVENT
+UID:f5cc7727-2bcc-5132-ade1-ef0dfd724566
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261101T202827Z
+DTEND:20261101T205827Z
+END:VEVENT
+BEGIN:VEVENT
+UID:00606d0e-f96a-52a0-94cf-926fe0ac34d5
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261109T070206Z
+DTEND:20261109T073206Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7c61641a-ddff-57e1-a3dd-be6950310623
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja za slobodu a demokraciu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+END:VEVENT
+BEGIN:VEVENT
+UID:c603df38-2457-5e11-af08-bad140d68993
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261117T114749Z
+DTEND:20261117T121749Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6dabf330-4eda-515a-9a76-bb8ec53c2337
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Virgo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20261122T072320Z
+DTEND:20261122T075320Z
+END:VEVENT
+BEGIN:VEVENT
+UID:02030c82-6b87-598b-ba3a-a503aa7faa4e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261124T145333Z
+DTEND:20261124T152333Z
+END:VEVENT
+BEGIN:VEVENT
+UID:52731ec9-0f19-5ea3-92e3-7e940d727852
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261201T060839Z
+DTEND:20261201T063839Z
+END:VEVENT
+BEGIN:VEVENT
+UID:18e726f2-431d-5952-868d-9998ad596e02
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261209T005151Z
+DTEND:20261209T012151Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f659b6cc-5f1b-5dd1-a74a-748270911ad5
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261217T054240Z
+DTEND:20261217T061240Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3fb90b18-61bd-52e0-bc9a-a88aa2a70c88
+DTSTAMP:20261225T092736Z
+SUMMARY:Zimný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20261221T205014Z
+DTEND:20261221T212014Z
+END:VEVENT
+BEGIN:VEVENT
+UID:010c5e6b-9103-527b-9615-385efaec2f96
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Libra
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20261221T205014Z
+DTEND:20261221T212014Z
+END:VEVENT
+BEGIN:VEVENT
+UID:621e3042-06aa-5f56-b535-79673fa13283
+DTSTAMP:20261225T092736Z
+SUMMARY:Štedrý deň
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+END:VEVENT
+BEGIN:VEVENT
+UID:1fcf1d41-a56c-5669-b61c-9c6e7c2abb8a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261224T012814Z
+DTEND:20261224T015814Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d272609a-7c37-5870-96de-6a6f08e85ec0
+DTSTAMP:20261225T092736Z
 SUMMARY:Prvý sviatok vianočný
 CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+END:VEVENT
+BEGIN:VEVENT
+UID:9f8c33c3-8655-5f2d-8adb-8ffec65ddf31
+DTSTAMP:20261225T092736Z
+SUMMARY:Druhý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+END:VEVENT
+BEGIN:VEVENT
+UID:7902447f-338a-517d-9eb0-b8ca6c3fbd12
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+END:VEVENT
+BEGIN:VEVENT
+UID:c2dc982c-b5b9-538d-86a7-94601b40467a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20261230T185929Z
+DTEND:20261230T192929Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e2e74d40-0396-54c8-ba07-fc0f43c0b566
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+END:VEVENT
+BEGIN:VEVENT
+UID:198528d7-2d29-52d8-8b22-1779e6c9fe8b
+DTSTAMP:20261225T092736Z
+SUMMARY:Zjavenie Pána (Traja králi)
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270106
+DTEND;VALUE=DATE:20270107
+END:VEVENT
+BEGIN:VEVENT
+UID:23bb0a52-db6b-59b9-a3fd-c666de304fd4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270107T202423Z
+DTEND:20270107T205423Z
+END:VEVENT
+BEGIN:VEVENT
+UID:15a51e58-b0e2-5405-b362-07df1811fcc6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270115T203430Z
+DTEND:20270115T210430Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e9f99f61-e38c-57f0-a3c5-2a0785ded630
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Scorpio
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270120T072950Z
+DTEND:20270120T075950Z
+END:VEVENT
+BEGIN:VEVENT
+UID:67c0d510-b80e-50e7-9690-91b784e130d1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270122T121723Z
+DTEND:20270122T124723Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e6e9a6-3395-5e23-8e48-a512ec269b1f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270129T105528Z
+DTEND:20270129T112528Z
+END:VEVENT
+BEGIN:VEVENT
+UID:400b277d-dc14-5c3d-9a10-8e3678e65d57
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270206T155607Z
+DTEND:20270206T162607Z
+END:VEVENT
+BEGIN:VEVENT
+UID:63ae4ae8-3177-53c3-950b-19c2a065511f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270214T075829Z
+DTEND:20270214T082829Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9ceb04c7-59e3-5df9-9dcc-8246137decc3
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Sagittarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270218T213328Z
+DTEND:20270218T220328Z
+END:VEVENT
+BEGIN:VEVENT
+UID:949fc644-b9cc-5536-9bba-7b80e0c0ff7c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270220T232339Z
+DTEND:20270220T235339Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ee50ccd6-9b52-57f8-8373-4e7235e6b608
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270228T051630Z
+DTEND:20270228T054630Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4daddc77-0104-51bc-bd6b-c75b6417537f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí pandémie COVID-19
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+END:VEVENT
+BEGIN:VEVENT
+UID:06675249-9747-5b85-8d63-537e010d995e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270308T092928Z
+DTEND:20270308T095928Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7d3195a0-c50b-5c37-aa29-05126591a4e2
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270315T162512Z
+DTEND:20270315T165512Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2e1b5386-747c-53a3-863b-22b457b09f9c
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Capricorn
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270320T202441Z
+DTEND:20270320T205441Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4de1e9fd-5ebe-5865-ae42-c94cd34f21d8
+DTSTAMP:20261225T092736Z
+SUMMARY:Jarná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20270320T202441Z
+DTEND:20270320T205441Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a0a3ec4d-d76f-57dc-af62-1515c22345b1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270322T104347Z
+DTEND:20270322T111347Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4e60b2cf-0f63-5a5f-8aed-5d01df2b1bb2
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň zápasu za ľudské práva
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270325
+DTEND;VALUE=DATE:20270326
+END:VEVENT
+BEGIN:VEVENT
+UID:4bef14bd-0b18-57bd-af94-18450ae6b44f
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľký piatok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270326
+DTEND;VALUE=DATE:20270327
+END:VEVENT
+BEGIN:VEVENT
+UID:52e9de95-efa5-5932-a3c1-a73b6f5e2b7f
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočná nedeľa
+CATEGORIES:Kresťanské sviatky
+DESCRIPTION:Veľkonočná nedeľa.
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+END:VEVENT
+BEGIN:VEVENT
+UID:6df5845c-2a6a-5271-a7b5-ac1a598b71c8
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočný pondelok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270329
+DTEND;VALUE=DATE:20270330
+END:VEVENT
+BEGIN:VEVENT
+UID:2bf9c54e-9043-5b72-9ad9-bb9a1bb4c0bc
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270330T005356Z
+DTEND:20270330T012356Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5ff3f102-361e-5398-98e3-31966b16526c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270406T235109Z
+DTEND:20270407T002109Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9dc969da-3be7-577a-952c-4d1a22ffc2ab
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň nespravodlivo stíhaných
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270413
+DTEND;VALUE=DATE:20270414
+END:VEVENT
+BEGIN:VEVENT
+UID:00aa074a-3c1f-59da-a5c2-e9599c21cb25
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270413T225639Z
+DTEND:20270413T232639Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6b67ef4f-dda9-58da-b7e0-e64724bf4898
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aquarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270420T071737Z
+DTEND:20270420T074737Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f7c5116f-1b18-5209-a992-d99c1e008333
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270420T222709Z
+DTEND:20270420T225709Z
+END:VEVENT
+BEGIN:VEVENT
+UID:356060bd-26fa-546c-ac7a-f49193017143
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270428T201752Z
+DTEND:20270428T204752Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5ab5f61e-5e1c-5e16-bd0d-13dc365fea1b
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok práce
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+END:VEVENT
+BEGIN:VEVENT
+UID:7a330ddf-0d40-5603-97e2-b91ebe723019
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pristúpenia Slovenskej republiky k Európskej únii
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+END:VEVENT
+BEGIN:VEVENT
+UID:bc1fd2a0-d914-5aa2-94d3-6e05ae299527
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie úmrtia M. R. Štefánika
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270504
+DTEND;VALUE=DATE:20270505
+END:VEVENT
+BEGIN:VEVENT
+UID:6bd4e9b1-3f48-5244-a1ef-1e4c424b3cfb
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270506T105838Z
+DTEND:20270506T112838Z
+END:VEVENT
+BEGIN:VEVENT
+UID:397fb5f7-f93c-5dea-a215-020bc283ac75
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň víťazstva nad fašizmom
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+END:VEVENT
+BEGIN:VEVENT
+UID:d593e610-ad3c-5ce4-83f3-76e50fe3e7d4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270513T044353Z
+DTEND:20270513T051353Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d95548a8-7f7a-5501-b09b-848333ea13ab
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270520T105901Z
+DTEND:20270520T112901Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0d8f16fb-4a32-5f46-b240-6d2c1ad535f9
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Pisces
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270521T061814Z
+DTEND:20270521T064814Z
+END:VEVENT
+BEGIN:VEVENT
+UID:de38b2c8-e0d5-5cdb-bda2-761ad19ed1ff
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270528T135756Z
+DTEND:20270528T142756Z
+END:VEVENT
+BEGIN:VEVENT
+UID:77a50f00-3787-5a44-8c9a-d6f52d44cef8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270604T194021Z
+DTEND:20270604T201021Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9a6aa085-705d-5c0c-9fce-5cac4d27e3a4
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Memoranda národa slovenského
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270608
+END:VEVENT
+BEGIN:VEVENT
+UID:36776fdc-a7d7-5127-b50e-68a5b8c6d295
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270611T105608Z
+DTEND:20270611T112608Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1b2feb44-8ad3-5331-8b3b-4031f5656a2b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270619T004421Z
+DTEND:20270619T011421Z
+END:VEVENT
+BEGIN:VEVENT
+UID:92fe61d3-d714-5bcc-ad67-58b872577607
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň odchodu okupačných vojsk sovietskej armády
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270621
+DTEND;VALUE=DATE:20270622
+END:VEVENT
+BEGIN:VEVENT
+UID:be188a79-5dc1-52f4-916a-4558abad1d9f
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aries
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270621T141050Z
+DTEND:20270621T144050Z
+END:VEVENT
+BEGIN:VEVENT
+UID:191737ad-284a-54f2-b8db-6157697bd179
+DTSTAMP:20261225T092736Z
+SUMMARY:Letný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20270621T141050Z
+DTEND:20270621T144050Z
+END:VEVENT
+BEGIN:VEVENT
+UID:74a2bc33-54f4-5891-8c9c-8bdfa55745b3
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pamiatky obetí komunistického režimu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+END:VEVENT
+BEGIN:VEVENT
+UID:ad27fcd8-094a-55bd-a320-b36599900304
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270627T045421Z
+DTEND:20270627T052421Z
+END:VEVENT
+BEGIN:VEVENT
+UID:aeced169-7426-54f0-9072-a02efca3a31f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270704T030205Z
+DTEND:20270704T033205Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a8f9337a-78fa-559e-beaa-b7df0abbdb96
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok svätého Cyrila a svätého Metoda
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+END:VEVENT
+BEGIN:VEVENT
+UID:a885c6be-1d19-567c-8f5e-ce5b5ff5d186
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Slovákov žijúcich v zahraničí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270705
+DTEND;VALUE=DATE:20270706
+END:VEVENT
+BEGIN:VEVENT
+UID:33f5eb91-78ab-51c0-8f4e-4637c41a3ac1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270710T183901Z
+DTEND:20270710T190901Z
+END:VEVENT
+BEGIN:VEVENT
+UID:adf0122a-b8d5-5137-9ab8-041eccabdd46
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie o zvrchovanosti Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+END:VEVENT
+BEGIN:VEVENT
+UID:74fd5f04-b549-5aa1-a464-d8a5fb043850
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270718T154455Z
+DTEND:20270718T161455Z
+END:VEVENT
+BEGIN:VEVENT
+UID:60f60637-36ba-5c9f-92e5-d630aa138716
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Taurus
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270723T010439Z
+DTEND:20270723T013439Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1c3a0d17-5422-59ef-991d-d932f26617a7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270726T165455Z
+DTEND:20270726T172455Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2e05c897-9ff5-5abc-be45-f5d82ecbc21a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270802T100514Z
+DTEND:20270802T103514Z
+END:VEVENT
+BEGIN:VEVENT
+UID:930d015a-b17d-5053-93e6-6b42dc3c8c0d
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Matice slovenskej
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270804
+DTEND;VALUE=DATE:20270805
+END:VEVENT
+BEGIN:VEVENT
+UID:839ce2b6-f3c6-5df0-b933-d0fa834433a7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270809T045410Z
+DTEND:20270809T052410Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e91e9213-ddbd-55bf-bb62-eee4bacad4ca
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí banských nešťastí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270811
+END:VEVENT
+BEGIN:VEVENT
+UID:c047f41f-1716-56f6-aad3-cd905ac1495a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270817T072841Z
+DTEND:20270817T075841Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b561d9b7-ae15-5afb-8911-67465da7c5fc
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí okupácie Česko-Slovenska v roku 1968
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+END:VEVENT
+BEGIN:VEVENT
+UID:190cfa67-6308-5c4e-8041-763367fc875c
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Gemini
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270823T081419Z
+DTEND:20270823T084419Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1e7e5784-5c24-50f8-aef7-7db97db6947a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270825T022721Z
+DTEND:20270825T025721Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5a426f5a-b29b-563a-95e8-cce475f9739e
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Slovenského národného povstania
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+END:VEVENT
+BEGIN:VEVENT
+UID:1031f74b-7b2a-53ca-82ef-a7ad6a3c7b52
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270831T174111Z
+DTEND:20270831T181111Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cf0ff6e9-9c98-5f47-9780-88475c02cbdf
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Ústavy Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20270902
+END:VEVENT
+BEGIN:VEVENT
+UID:06a81300-6767-553f-9ee8-80abe983ad62
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270907T183119Z
+DTEND:20270907T190119Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cc8478ff-f116-5973-88c0-35857a2a1cf7
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí holokaustu a rasového násilia
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+END:VEVENT
+BEGIN:VEVENT
+UID:644838ac-1d35-528d-89a0-8ec81c6e7682
+DTSTAMP:20261225T092736Z
+SUMMARY:Sedembolestná Panna Mária
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20270916
+END:VEVENT
+BEGIN:VEVENT
+UID:be751458-18d1-5333-9ac7-32c21ba6950e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270915T230331Z
+DTEND:20270915T233331Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7b4c7688-a506-57bb-b7f5-925003b609bd
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň štátnej vlajky Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+END:VEVENT
+BEGIN:VEVENT
+UID:a28c22c6-a74b-5b3e-a8af-7ac5e59ab1c9
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej národnej rady
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+END:VEVENT
+BEGIN:VEVENT
+UID:e2a42538-1ab2-5647-ac4d-71e84b310041
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja proti nenávistným prejavom na deťoch
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20270922
+DTEND;VALUE=DATE:20270923
+END:VEVENT
+BEGIN:VEVENT
+UID:41626d2a-eb2a-538d-89e0-f7c228e02b12
+DTSTAMP:20261225T092736Z
+SUMMARY:Jesenná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20270923T060143Z
+DTEND:20270923T063143Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1a2aa1ca-4e9d-51d3-af79-1c2b67c2c715
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Cancer
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20270923T060143Z
+DTEND:20270923T063143Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4987b95b-0739-57e7-bd00-1bc31ed38a80
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270923T102028Z
+DTEND:20270923T105028Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4f3f752a-7ee3-5216-b899-f02ec6c66d08
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20270930T023605Z
+DTEND:20270930T030605Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a54b988f-14ed-5e2e-86ea-a532684f798d
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň hrdinov Karpatsko-duklianskej operácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271006
+DTEND;VALUE=DATE:20271007
+END:VEVENT
+BEGIN:VEVENT
+UID:d95e879f-4882-5e39-a152-2ca41c12c60a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271007T114724Z
+DTEND:20271007T121724Z
+END:VEVENT
+BEGIN:VEVENT
+UID:85da4b29-4528-5ac4-b458-7bef250c766a
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň samizdatu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+END:VEVENT
+BEGIN:VEVENT
+UID:42bee241-9fed-5733-8b6f-9c8d05c48f83
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271015T134700Z
+DTEND:20271015T141700Z
+END:VEVENT
+BEGIN:VEVENT
+UID:361e546c-0873-5253-bc8b-14a117e42457
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271022T172909Z
+DTEND:20271022T175909Z
+END:VEVENT
+BEGIN:VEVENT
+UID:90dfdd73-9532-5cf4-b184-386fd9376538
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Leo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20271023T153252Z
+DTEND:20271023T160252Z
+END:VEVENT
+BEGIN:VEVENT
+UID:55c63659-5196-5fcd-adba-1da0ac03d440
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň černovskej tragédie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271027
+DTEND;VALUE=DATE:20271028
+END:VEVENT
+BEGIN:VEVENT
+UID:5059592d-acef-5b52-ae0f-363927e05eb6
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku samostatného česko-slovenského štátu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+END:VEVENT
+BEGIN:VEVENT
+UID:ac195a6b-b9df-5ce3-bd3f-dcf52e1c5595
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň narodenia Ľudovíta Štúra
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+END:VEVENT
+BEGIN:VEVENT
+UID:8711316f-548c-5dbc-94ad-352d08bb0af3
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271029T133634Z
+DTEND:20271029T140634Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7b5f731d-c417-53c2-abbf-f1cdc290967e
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie slovenského národa
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+END:VEVENT
+BEGIN:VEVENT
+UID:d6e51670-3b3f-5b7b-903c-685b4daef9e3
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň reformácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+END:VEVENT
+BEGIN:VEVENT
+UID:529285d5-9cd5-5515-ba4d-1a7410064be7
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok všetkých svätých
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271102
+END:VEVENT
+BEGIN:VEVENT
+UID:eafa1515-77a9-5385-839a-8f920573f411
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271106T080001Z
+DTEND:20271106T083001Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b7f4c190-0a5b-5195-ac03-d7882891cc79
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271114T032555Z
+DTEND:20271114T035555Z
+END:VEVENT
+BEGIN:VEVENT
+UID:840b1c7a-c4be-5ed9-88dd-7bc426470ec6
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja za slobodu a demokraciu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20271117
+DTEND;VALUE=DATE:20271118
+END:VEVENT
+BEGIN:VEVENT
+UID:5f5023d0-04b3-5c9b-a92e-70979ef849bb
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271121T004812Z
+DTEND:20271121T011812Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7def3dae-3ee5-50b2-92a3-bab5bb912a4a
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Virgo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20271122T131613Z
+DTEND:20271122T134613Z
+END:VEVENT
+BEGIN:VEVENT
+UID:62302527-e6db-546c-95b7-f8e56497e3d4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271128T032426Z
+DTEND:20271128T035426Z
+END:VEVENT
+BEGIN:VEVENT
+UID:31dbd200-f2a5-5c03-b19f-5e4ef1549015
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271206T052208Z
+DTEND:20271206T055208Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7f330d9b-5aaa-50e6-833f-8a68f99a533b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271213T160848Z
+DTEND:20271213T163848Z
+END:VEVENT
+BEGIN:VEVENT
+UID:77bde706-e36a-51fe-ab50-1f422ee1d99a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271220T091054Z
+DTEND:20271220T094054Z
+END:VEVENT
+BEGIN:VEVENT
+UID:07a52370-3fdb-5c66-9bfb-d37f45cbf817
+DTSTAMP:20261225T092736Z
+SUMMARY:Zimný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20271222T024209Z
+DTEND:20271222T031209Z
+END:VEVENT
+BEGIN:VEVENT
+UID:12b53877-5c3b-56f9-a207-4530ad3e3976
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Libra
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20271222T024209Z
+DTEND:20271222T031209Z
+END:VEVENT
+BEGIN:VEVENT
+UID:aa3ae33f-b1d2-5499-b1ee-149d912ee8bf
+DTSTAMP:20261225T092736Z
+SUMMARY:Štedrý deň
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20271224
+DTEND;VALUE=DATE:20271225
+END:VEVENT
+BEGIN:VEVENT
+UID:654a5e50-3bea-58b3-9770-75986fe8422f
+DTSTAMP:20261225T092736Z
+SUMMARY:Prvý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+END:VEVENT
+BEGIN:VEVENT
+UID:9cf6c261-341e-555b-b534-e7c887bea80e
+DTSTAMP:20261225T092736Z
+SUMMARY:Druhý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+END:VEVENT
+BEGIN:VEVENT
+UID:d9833017-1223-5b29-9be8-d463cecab397
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20271227T201219Z
+DTEND:20271227T204219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4cc341c7-2743-5dd8-9ecb-f84d9efbeb77
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20271230
+DTEND;VALUE=DATE:20271231
+END:VEVENT
+BEGIN:VEVENT
+UID:c9b37bc3-969a-509d-a0c6-5d8851daeb5d
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280101
+DTEND;VALUE=DATE:20280102
+END:VEVENT
+BEGIN:VEVENT
+UID:1188d3ed-fe36-5615-956d-7737b2b456f8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280105T014028Z
+DTEND:20280105T021028Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a0b9a053-a494-54df-9517-72a708f88deb
+DTSTAMP:20261225T092736Z
+SUMMARY:Zjavenie Pána (Traja králi)
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280106
+DTEND;VALUE=DATE:20280107
+END:VEVENT
+BEGIN:VEVENT
+UID:2271eb06-10de-552c-80c2-f2948692a22f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280112T040305Z
+DTEND:20280112T043305Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5dd36bd6-e0ac-5976-830a-10b8fc3aa11d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280118T192559Z
+DTEND:20280118T195559Z
+END:VEVENT
+BEGIN:VEVENT
+UID:88fe4b37-5149-5bae-8b42-37110c2d3f7e
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Scorpio
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280120T132155Z
+DTEND:20280120T135155Z
+END:VEVENT
+BEGIN:VEVENT
+UID:219e0c42-980a-506b-85aa-34f9e6248f6f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280126T151231Z
+DTEND:20280126T154231Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2e615b1e-f5e4-53e2-b86f-c6f078e449eb
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280203T191030Z
+DTEND:20280203T194030Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3f375924-e326-5ba1-b585-af3c82ded53f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280210T150346Z
+DTEND:20280210T153346Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a14dbca5-d5aa-5f70-9fb4-7c15aa02d688
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280217T080800Z
+DTEND:20280217T083800Z
+END:VEVENT
+BEGIN:VEVENT
+UID:63ed54e7-d5fb-570d-bc99-0d6f42fa33b7
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Sagittarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280219T032601Z
+DTEND:20280219T035601Z
+END:VEVENT
+BEGIN:VEVENT
+UID:614105dd-514c-57c5-be1f-3e6ae489e153
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280225T103725Z
+DTEND:20280225T110725Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b3dbfc2e-ca3b-52b7-b3ed-a77310e555ed
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280304T090225Z
+DTEND:20280304T093225Z
+END:VEVENT
+BEGIN:VEVENT
+UID:77476fe4-9380-55e0-b0c6-12cca9869093
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí pandémie COVID-19
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280306
+DTEND;VALUE=DATE:20280307
+END:VEVENT
+BEGIN:VEVENT
+UID:1657a7b7-ead8-5658-ae0a-3a7cb3109871
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280311T010605Z
+DTEND:20280311T013605Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c682a6f0-1bfc-575e-96bc-3030742c60ac
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280317T232251Z
+DTEND:20280317T235251Z
+END:VEVENT
+BEGIN:VEVENT
+UID:597a268e-4e61-55bd-945b-61092881c23d
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Capricorn
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280320T021708Z
+DTEND:20280320T024708Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a67aab7c-6ef3-57a0-ac4b-bb13daa08294
+DTSTAMP:20261225T092736Z
+SUMMARY:Jarná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20280320T021708Z
+DTEND:20280320T024708Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8ef58e00-9164-51e0-97f1-349cc883a4eb
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň zápasu za ľudské práva
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280325
+DTEND;VALUE=DATE:20280326
+END:VEVENT
+BEGIN:VEVENT
+UID:27db3c1e-b797-5d44-9f91-4b2555f48a99
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280326T043119Z
+DTEND:20280326T050119Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d53d97e2-c9e8-59b7-a83e-404d83bb45f1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280402T191529Z
+DTEND:20280402T194529Z
+END:VEVENT
+BEGIN:VEVENT
+UID:316b7c79-25d0-5ae9-8632-c7d0df47aeec
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280409T102637Z
+DTEND:20280409T105637Z
+END:VEVENT
+BEGIN:VEVENT
+UID:96f57c7b-7ea0-520d-9961-27013c28f7f6
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň nespravodlivo stíhaných
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280413
+DTEND;VALUE=DATE:20280414
+END:VEVENT
+BEGIN:VEVENT
+UID:5a3832df-dfc4-54bb-bf3c-13e3a1c42c6d
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľký piatok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280414
+DTEND;VALUE=DATE:20280415
+END:VEVENT
+BEGIN:VEVENT
+UID:ad3453d5-2d74-5000-b349-80f32c8a0011
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočná nedeľa
+CATEGORIES:Kresťanské sviatky
+DESCRIPTION:Veľkonočná nedeľa.
+DTSTART;VALUE=DATE:20280416
+DTEND;VALUE=DATE:20280417
+END:VEVENT
+BEGIN:VEVENT
+UID:c8d1f878-c150-5fa7-8d96-1dc399b06597
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280416T163656Z
+DTEND:20280416T170656Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3568fc80-0401-58e7-af93-a6989cc16222
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočný pondelok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280417
+DTEND;VALUE=DATE:20280418
+END:VEVENT
+BEGIN:VEVENT
+UID:82b88111-eb11-5f8e-bec4-b4085ab21bca
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aquarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280419T130928Z
+DTEND:20280419T133928Z
+END:VEVENT
+BEGIN:VEVENT
+UID:746b857a-ab15-5528-845c-17a25fe7c2d7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280424T194656Z
+DTEND:20280424T201656Z
+END:VEVENT
+BEGIN:VEVENT
+UID:80bf6770-8123-5610-8617-457ca2f3c774
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok práce
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+END:VEVENT
+BEGIN:VEVENT
+UID:55b64f11-ca85-51f8-9265-92dbaa13b2d8
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pristúpenia Slovenskej republiky k Európskej únii
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280501
+DTEND;VALUE=DATE:20280502
+END:VEVENT
+BEGIN:VEVENT
+UID:591d9e49-1a77-5bbc-ab34-3e39a4b11e9e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280502T022545Z
+DTEND:20280502T025545Z
+END:VEVENT
+BEGIN:VEVENT
+UID:30355602-4be2-5c75-ba65-31afc61351fc
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie úmrtia M. R. Štefánika
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280504
+DTEND;VALUE=DATE:20280505
+END:VEVENT
+BEGIN:VEVENT
+UID:98895b41-c2ec-5108-9bf0-600f6ceb79c8
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň víťazstva nad fašizmom
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280508
+DTEND;VALUE=DATE:20280509
+END:VEVENT
+BEGIN:VEVENT
+UID:85543536-50da-5962-bd53-5a48fbbfefc4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280508T194856Z
+DTEND:20280508T201856Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2b3f9f7a-2ed4-539c-b2dd-3ee2bfd06864
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280516T104306Z
+DTEND:20280516T111306Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b0ed8546-0bed-5881-a411-cffb4dffa00c
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Pisces
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280520T120948Z
+DTEND:20280520T123948Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d955f3ef-239e-5a89-a678-3c6de2897a61
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280524T081619Z
+DTEND:20280524T084619Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6907a746-a46d-5665-af4b-a149fec9f372
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280531T073637Z
+DTEND:20280531T080637Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a641a0ae-3c1b-5870-861b-1ecc3eb03567
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Memoranda národa slovenského
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280607
+DTEND;VALUE=DATE:20280608
+END:VEVENT
+BEGIN:VEVENT
+UID:642854a5-a5ed-5178-b10e-629a2dd76029
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280607T060849Z
+DTEND:20280607T063849Z
+END:VEVENT
+BEGIN:VEVENT
+UID:51d4d0bb-0483-55c6-a5ed-d2eada11cfe8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280615T042725Z
+DTEND:20280615T045725Z
+END:VEVENT
+BEGIN:VEVENT
+UID:981b9819-fba8-515f-998c-b941ff5e0c7e
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aries
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280620T200200Z
+DTEND:20280620T203200Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a00ba207-9030-57d8-97b7-44fd38f8cae3
+DTSTAMP:20261225T092736Z
+SUMMARY:Letný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20280620T200200Z
+DTEND:20280620T203200Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5713a8b6-ab2b-5c27-aaf5-c9926509878a
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň odchodu okupačných vojsk sovietskej armády
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280621
+DTEND;VALUE=DATE:20280622
+END:VEVENT
+BEGIN:VEVENT
+UID:b3bd9ee4-6271-5338-a354-82a7d5a79784
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280622T182733Z
+DTEND:20280622T185733Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bb81edd4-b3ad-5ea7-a64c-9fb7d585fced
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pamiatky obetí komunistického režimu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280624
+DTEND;VALUE=DATE:20280625
+END:VEVENT
+BEGIN:VEVENT
+UID:5e7edddc-306c-53d7-a69e-056e401f8ea7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280629T121037Z
+DTEND:20280629T124037Z
+END:VEVENT
+BEGIN:VEVENT
+UID:066c0117-b313-596b-b154-f601930fe8cd
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok svätého Cyrila a svätého Metoda
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280706
+END:VEVENT
+BEGIN:VEVENT
+UID:f6102cb4-1f80-5f6a-a1a1-bbe8fe5d66ee
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Slovákov žijúcich v zahraničí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280705
+DTEND;VALUE=DATE:20280706
+END:VEVENT
+BEGIN:VEVENT
+UID:50705be5-1c94-5559-abca-9a190e597a0a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280706T181049Z
+DTEND:20280706T184049Z
+END:VEVENT
+BEGIN:VEVENT
+UID:90518e29-2fa2-5eb2-be57-db804e66cec0
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280714T205635Z
+DTEND:20280714T212635Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e145272b-ef2c-5800-9ff4-df112284244a
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie o zvrchovanosti Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280717
+DTEND;VALUE=DATE:20280718
+END:VEVENT
+BEGIN:VEVENT
+UID:2726f08e-884d-5c9d-af75-42279907caf3
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280722T030143Z
+DTEND:20280722T033143Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ee5d5513-85ef-55ef-9d5c-859b198adfab
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Taurus
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280722T065358Z
+DTEND:20280722T072358Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5b245011-bc23-5584-a466-c83e9a0bd9a8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280728T174009Z
+DTEND:20280728T181009Z
+END:VEVENT
+BEGIN:VEVENT
+UID:168f0280-57dc-5807-b865-57e512b020ad
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Matice slovenskej
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280804
+DTEND;VALUE=DATE:20280805
+END:VEVENT
+BEGIN:VEVENT
+UID:64b4684b-4f4b-551f-ac33-164ee4245e65
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280805T080949Z
+DTEND:20280805T083949Z
+END:VEVENT
+BEGIN:VEVENT
+UID:816cd2f1-40b4-50bc-ac48-420a05495090
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí banských nešťastí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280810
+DTEND;VALUE=DATE:20280811
+END:VEVENT
+BEGIN:VEVENT
+UID:386b5006-eeed-56d4-8462-384274d35380
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280813T114520Z
+DTEND:20280813T121520Z
+END:VEVENT
+BEGIN:VEVENT
+UID:320afd92-2888-58a6-9b44-06edfe868fe6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280820T104351Z
+DTEND:20280820T111351Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a7c78167-3671-52c3-9afd-09f40b0f2204
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí okupácie Česko-Slovenska v roku 1968
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280821
+DTEND;VALUE=DATE:20280822
+END:VEVENT
+BEGIN:VEVENT
+UID:75d4193c-35ef-5a47-9ac6-c4e688c48a3e
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Gemini
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280822T140055Z
+DTEND:20280822T143055Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6ac794f6-4126-5049-ac85-f8a703336748
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280827T013553Z
+DTEND:20280827T020553Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6ca9b95f-13a8-5fde-894b-0a5344ef2647
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Slovenského národného povstania
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280829
+DTEND;VALUE=DATE:20280830
+END:VEVENT
+BEGIN:VEVENT
+UID:a4afcb42-2672-575c-b853-a25c05e37f56
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Ústavy Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20280901
+DTEND;VALUE=DATE:20280902
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe5a474-3c9d-55f6-8c3a-5c1096dddacf
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280903T234735Z
+DTEND:20280904T001735Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9806fcf6-dd3a-5ed4-86c1-9315176bec67
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí holokaustu a rasového násilia
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280909
+DTEND;VALUE=DATE:20280910
+END:VEVENT
+BEGIN:VEVENT
+UID:1ee6460b-73f6-5401-ad4f-7765ad4a1140
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280912T004546Z
+DTEND:20280912T011546Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cd38e341-c2ce-5d96-b398-3c5038918632
+DTSTAMP:20261225T092736Z
+SUMMARY:Sedembolestná Panna Mária
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20280915
+DTEND;VALUE=DATE:20280916
+END:VEVENT
+BEGIN:VEVENT
+UID:88ad023a-bfd9-504c-a911-25362d2c4635
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň štátnej vlajky Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280918
+DTEND;VALUE=DATE:20280919
+END:VEVENT
+BEGIN:VEVENT
+UID:b49c983a-712c-5aa4-ad01-921d5164275e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280918T182345Z
+DTEND:20280918T185345Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e7f6714a-2b64-5371-ab5b-5c12ebf9b8db
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej národnej rady
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280919
+DTEND;VALUE=DATE:20280920
+END:VEVENT
+BEGIN:VEVENT
+UID:992b57a1-c4d5-5d58-ac59-ada6d9d66153
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja proti nenávistným prejavom na deťoch
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20280922
+DTEND;VALUE=DATE:20280923
+END:VEVENT
+BEGIN:VEVENT
+UID:a5ec7d32-9412-5556-8f55-54a0550bf6de
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Cancer
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20280922T114518Z
+DTEND:20280922T121518Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9507a841-d47d-59ac-a6c3-dff18cff0160
+DTSTAMP:20261225T092736Z
+SUMMARY:Jesenná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20280922T114518Z
+DTEND:20280922T121518Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a495ab7b-a3db-5b1b-86b1-15a4ee390929
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20280925T131002Z
+DTEND:20280925T134002Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4d855131-9200-5d09-8a5b-c0046dfe0972
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281003T162459Z
+DTEND:20281003T165459Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7fe925e6-f0e1-5e8c-b5c5-f03592a258dc
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň hrdinov Karpatsko-duklianskej operácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281006
+DTEND;VALUE=DATE:20281007
+END:VEVENT
+BEGIN:VEVENT
+UID:1752834c-a1d0-5f25-897a-ac5910881ae4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281011T115652Z
+DTEND:20281011T122652Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8ecab925-cc3c-50ca-81ed-3a9a3c3bae40
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň samizdatu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281012
+DTEND;VALUE=DATE:20281013
+END:VEVENT
+BEGIN:VEVENT
+UID:dd71123d-4f74-5e37-8431-bc5c2c8b259f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281018T025649Z
+DTEND:20281018T032649Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f9ac5c58-adce-5c4c-8efd-98301150a7a2
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Leo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20281022T211322Z
+DTEND:20281022T214322Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f3281d5b-0630-5457-96c9-db81cc24de61
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281025T045311Z
+DTEND:20281025T052311Z
+END:VEVENT
+BEGIN:VEVENT
+UID:dac90fb9-07ab-510c-b542-39f3fa46622c
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň černovskej tragédie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281027
+DTEND;VALUE=DATE:20281028
+END:VEVENT
+BEGIN:VEVENT
+UID:d80aeba1-5936-5d2b-8076-29595cbb7f39
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku samostatného česko-slovenského štátu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20281028
+DTEND;VALUE=DATE:20281029
+END:VEVENT
+BEGIN:VEVENT
+UID:a98950dd-2c13-59e2-9399-bd4d5818c9c3
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň narodenia Ľudovíta Štúra
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281029
+DTEND;VALUE=DATE:20281030
+END:VEVENT
+BEGIN:VEVENT
+UID:57265653-e837-5fc6-bd13-2f6db8b0f336
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie slovenského národa
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281030
+DTEND;VALUE=DATE:20281031
+END:VEVENT
+BEGIN:VEVENT
+UID:f822c456-fc8f-5441-a155-aee9235a5642
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň reformácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281031
+DTEND;VALUE=DATE:20281101
+END:VEVENT
+BEGIN:VEVENT
+UID:1e9af411-f868-5e7b-b6c7-4df6977851f3
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok všetkých svätých
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20281101
+DTEND;VALUE=DATE:20281102
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcd330f-baba-5bf6-a7ec-159149ac63cd
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281102T091721Z
+DTEND:20281102T094721Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8beba51b-a723-5012-bba0-7dd5a04daae4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281109T212553Z
+DTEND:20281109T215553Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1722ce6f-3b51-53e4-ad43-ec155f631296
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281116T131802Z
+DTEND:20281116T134802Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e877b7d3-da82-5a8c-9b54-19439746549f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja za slobodu a demokraciu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20281117
+DTEND;VALUE=DATE:20281118
+END:VEVENT
+BEGIN:VEVENT
+UID:5e0f92a2-7952-54fa-8e63-41939c865c09
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Virgo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20281121T185422Z
+DTEND:20281121T192422Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ab8f7e0a-6bb2-5c4e-a9c6-96c64697e77c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281124T001439Z
+DTEND:20281124T004439Z
+END:VEVENT
+BEGIN:VEVENT
+UID:61d4b469-ac75-515f-82fe-339ddbfcf42b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281202T014014Z
+DTEND:20281202T021014Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e5a21b98-2ef3-53b9-8dfa-2d7aabb60526
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281209T053856Z
+DTEND:20281209T060856Z
+END:VEVENT
+BEGIN:VEVENT
+UID:56f0e659-7d9f-54a8-9bee-d0e8dd7f15a1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281216T020619Z
+DTEND:20281216T023619Z
+END:VEVENT
+BEGIN:VEVENT
+UID:585e060e-7e8e-543a-9090-ec83da8bf326
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Libra
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20281221T081939Z
+DTEND:20281221T084939Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8d67a290-040c-5259-a329-76ab738e08d5
+DTSTAMP:20261225T092736Z
+SUMMARY:Zimný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20281221T081939Z
+DTEND:20281221T084939Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5037423a-3aae-550b-ae10-db0aac1507ea
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281223T214458Z
+DTEND:20281223T221458Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3082e559-838f-5f4e-a646-73df5689624c
+DTSTAMP:20261225T092736Z
+SUMMARY:Štedrý deň
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20281224
+DTEND;VALUE=DATE:20281225
+END:VEVENT
+BEGIN:VEVENT
+UID:cbc648fb-09e0-5cbe-a306-2fe724f66e66
+DTSTAMP:20261225T092736Z
+SUMMARY:Prvý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20281225
+DTEND;VALUE=DATE:20281226
+END:VEVENT
+BEGIN:VEVENT
+UID:50ac61da-a247-5787-a94f-dc161cd721c0
+DTSTAMP:20261225T092736Z
+SUMMARY:Druhý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20281226
+DTEND;VALUE=DATE:20281227
+END:VEVENT
+BEGIN:VEVENT
+UID:fb075027-2989-5c08-8150-11a91733bbaf
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20281230
+DTEND;VALUE=DATE:20281231
+END:VEVENT
+BEGIN:VEVENT
+UID:6e91f217-96fc-51d1-bd6f-334c5f92edd5
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20281231T164831Z
+DTEND:20281231T171831Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2c19325d-449a-5416-9b69-119065bf0ac9
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290101
+DTEND;VALUE=DATE:20290102
+END:VEVENT
+BEGIN:VEVENT
+UID:82b1f20f-469d-5cbf-a94f-25494b14da99
+DTSTAMP:20261225T092736Z
+SUMMARY:Zjavenie Pána (Traja králi)
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290106
+DTEND;VALUE=DATE:20290107
+END:VEVENT
+BEGIN:VEVENT
+UID:f9b53876-1332-5488-8c65-0088be33e37b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290107T132623Z
+DTEND:20290107T135623Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a98ecf49-7009-5df0-a071-e9e522f4bb41
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290114T172431Z
+DTEND:20290114T175431Z
+END:VEVENT
+BEGIN:VEVENT
+UID:cdd8045e-18b4-5abd-a1a2-5e57398343ba
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Scorpio
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290119T190052Z
+DTEND:20290119T193052Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c9c08857-2282-5801-ac8f-c0473c4f3e38
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290122T192314Z
+DTEND:20290122T195314Z
+END:VEVENT
+BEGIN:VEVENT
+UID:80fc24f9-49dd-5f16-ac6e-1f496c73789c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290130T060337Z
+DTEND:20290130T063337Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bfa36691-fd7a-5e90-ba5d-c6927ad89be7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290205T215213Z
+DTEND:20290205T222213Z
+END:VEVENT
+BEGIN:VEVENT
+UID:da9f16ff-54aa-51b1-b148-b4c45b47bc56
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290213T103131Z
+DTEND:20290213T110131Z
+END:VEVENT
+BEGIN:VEVENT
+UID:081d0297-7d74-5d77-8b26-b5a550112ad0
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Sagittarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290218T090755Z
+DTEND:20290218T093755Z
+END:VEVENT
+BEGIN:VEVENT
+UID:26d169fb-5ed6-52b1-93b5-54a66123f7f6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290221T150954Z
+DTEND:20290221T153954Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e37788ff-767e-5965-843f-d0ab55a00a21
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290228T171015Z
+DTEND:20290228T174015Z
+END:VEVENT
+BEGIN:VEVENT
+UID:43acb465-8611-52fb-8e81-e1e4885ecd4c
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí pandémie COVID-19
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290306
+DTEND;VALUE=DATE:20290307
+END:VEVENT
+BEGIN:VEVENT
+UID:55106a00-9961-5448-9bd2-e79451ee7883
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290307T075137Z
+DTEND:20290307T082137Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7ab8483e-84f7-5ba9-b6b9-3530dd3128d7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290315T041915Z
+DTEND:20290315T044915Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f79129d1-9821-5030-bc7b-d8b197c16205
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Capricorn
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290320T080158Z
+DTEND:20290320T083158Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e7bba281-a21d-5b0c-95fa-dc6e7bd65e04
+DTSTAMP:20261225T092736Z
+SUMMARY:Jarná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20290320T080158Z
+DTEND:20290320T083158Z
+END:VEVENT
+BEGIN:VEVENT
+UID:87ad33dc-0297-508d-b695-a957017d8d1d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290323T073308Z
+DTEND:20290323T080308Z
+END:VEVENT
+BEGIN:VEVENT
+UID:de6b0144-7f63-51d9-b945-c95ee52afe80
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň zápasu za ľudské práva
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290325
+DTEND;VALUE=DATE:20290326
+END:VEVENT
+BEGIN:VEVENT
+UID:065f0063-0426-58da-8080-287b10c6e44c
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľký piatok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290330
+DTEND;VALUE=DATE:20290331
+END:VEVENT
+BEGIN:VEVENT
+UID:a9f1f611-e010-5946-a741-8f417a297c8e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290330T022625Z
+DTEND:20290330T025625Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8ed5d070-97de-57fe-b366-ffb6a759045d
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočná nedeľa
+CATEGORIES:Kresťanské sviatky
+DESCRIPTION:Veľkonočná nedeľa.
+DTSTART;VALUE=DATE:20290401
+DTEND;VALUE=DATE:20290402
+END:VEVENT
+BEGIN:VEVENT
+UID:35d56dfe-c759-5ed5-8624-30df5a0b2aff
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočný pondelok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290402
+DTEND;VALUE=DATE:20290403
+END:VEVENT
+BEGIN:VEVENT
+UID:2150b7f3-06d1-5e5f-b628-bf99df479dc1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290405T195136Z
+DTEND:20290405T202136Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c1de6966-5409-5584-bb5a-ccd7d2b91669
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň nespravodlivo stíhaných
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290413
+DTEND;VALUE=DATE:20290414
+END:VEVENT
+BEGIN:VEVENT
+UID:c7a64ccd-8f1b-54a8-976b-c2b84057068b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290413T214011Z
+DTEND:20290413T221011Z
+END:VEVENT
+BEGIN:VEVENT
+UID:14202734-8ad2-558b-97ea-1613ea135cfc
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aquarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290419T185541Z
+DTEND:20290419T192541Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e08eeb7f-d5de-5a00-8987-47739d302c7b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290421T195009Z
+DTEND:20290421T202009Z
+END:VEVENT
+BEGIN:VEVENT
+UID:14ca9c30-1cb5-5d0e-9e70-3c2e51ddd301
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290428T103648Z
+DTEND:20290428T110648Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3e80a8f8-3e80-5cc6-8fae-1710bc0e1b13
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok práce
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+END:VEVENT
+BEGIN:VEVENT
+UID:77020c44-a665-5911-9254-b4a9fb917604
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pristúpenia Slovenskej republiky k Európskej únii
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290501
+DTEND;VALUE=DATE:20290502
+END:VEVENT
+BEGIN:VEVENT
+UID:ea9876af-541e-550f-9eed-305dffb8e23f
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie úmrtia M. R. Štefánika
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290504
+DTEND;VALUE=DATE:20290505
+END:VEVENT
+BEGIN:VEVENT
+UID:a97651bd-3794-5251-a096-40f58c529e1b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290505T094807Z
+DTEND:20290505T101807Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b21522d8-2f72-5da2-bcbf-a1a2855475ec
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň víťazstva nad fašizmom
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290508
+DTEND;VALUE=DATE:20290509
+END:VEVENT
+BEGIN:VEVENT
+UID:ef843fc1-15e1-59ba-8a1e-39a9c4212807
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290513T134209Z
+DTEND:20290513T141209Z
+END:VEVENT
+BEGIN:VEVENT
+UID:45418d44-f1fe-587e-950c-1187ccf09684
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Pisces
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290520T175552Z
+DTEND:20290520T182552Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ecbaab0a-0937-56c3-96c9-64eb92381f5d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290521T041609Z
+DTEND:20290521T044609Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ce3addee-4e03-5028-a0bc-15f5fe908942
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290527T183730Z
+DTEND:20290527T190730Z
+END:VEVENT
+BEGIN:VEVENT
+UID:80cc5dff-c411-55bb-a61d-47b76012813c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290604T011852Z
+DTEND:20290604T014852Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0b189b8f-fb17-59b2-8874-00fd6fb8a98b
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Memoranda národa slovenského
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290607
+DTEND;VALUE=DATE:20290608
+END:VEVENT
+BEGIN:VEVENT
+UID:7319e8fc-3cec-5ef0-a9f7-d00b491c733f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290612T035033Z
+DTEND:20290612T042033Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f109a078-7050-56e5-94e2-66a9d2d48a2e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290619T095408Z
+DTEND:20290619T102408Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d0b32f20-f85f-5174-a98b-f2b2556c85bc
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň odchodu okupačných vojsk sovietskej armády
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290621
+DTEND;VALUE=DATE:20290622
+END:VEVENT
+BEGIN:VEVENT
+UID:4b20146b-81cb-517d-a5bd-7f517205cf53
+DTSTAMP:20261225T092736Z
+SUMMARY:Letný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20290621T014817Z
+DTEND:20290621T021817Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e9474bf1-fbfb-583f-b436-6d214e0ce4b3
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aries
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290621T014817Z
+DTEND:20290621T021817Z
+END:VEVENT
+BEGIN:VEVENT
+UID:32975d83-1dd8-5c81-bb8c-145727ddaa19
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pamiatky obetí komunistického režimu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290624
+DTEND;VALUE=DATE:20290625
+END:VEVENT
+BEGIN:VEVENT
+UID:5abc5512-9155-5467-a59a-f20e1abb2ba7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290626T032221Z
+DTEND:20290626T035221Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a5facfcc-4218-5d2a-aa77-9666df92ce19
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290703T175731Z
+DTEND:20290703T182731Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2b90d391-02d4-5295-825e-c4b073482939
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok svätého Cyrila a svätého Metoda
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290705
+DTEND;VALUE=DATE:20290706
+END:VEVENT
+BEGIN:VEVENT
+UID:067ce8a9-d08d-5b3f-9094-3c75025be9f9
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Slovákov žijúcich v zahraničí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290705
+DTEND;VALUE=DATE:20290706
+END:VEVENT
+BEGIN:VEVENT
+UID:144f8b2a-85a2-50d4-91d3-f8c2fbbab117
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290711T155104Z
+DTEND:20290711T162104Z
+END:VEVENT
+BEGIN:VEVENT
+UID:50f3b15e-11fc-5640-97c3-25316aa7fe8e
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie o zvrchovanosti Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290717
+DTEND;VALUE=DATE:20290718
+END:VEVENT
+BEGIN:VEVENT
+UID:f3ed94da-dc39-577a-a42f-239004e77e9a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290718T141420Z
+DTEND:20290718T144420Z
+END:VEVENT
+BEGIN:VEVENT
+UID:537902ea-3f49-5abf-a842-c40d17d89873
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Taurus
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290722T124205Z
+DTEND:20290722T131205Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b89a352f-d944-561b-8e2b-e8dea1478856
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290725T133546Z
+DTEND:20290725T140546Z
+END:VEVENT
+BEGIN:VEVENT
+UID:08446dee-f33b-5140-8df3-4ed60832edf8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290802T111524Z
+DTEND:20290802T114524Z
+END:VEVENT
+BEGIN:VEVENT
+UID:95087ff9-eabb-5805-af53-0e6abfe04a22
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Matice slovenskej
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290804
+DTEND;VALUE=DATE:20290805
+END:VEVENT
+BEGIN:VEVENT
+UID:4950c671-f441-5c36-974c-15d183898fd8
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí banských nešťastí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290810
+DTEND;VALUE=DATE:20290811
+END:VEVENT
+BEGIN:VEVENT
+UID:f89bd181-81ef-521c-8ec1-3d55f280f1a3
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290810T015547Z
+DTEND:20290810T022547Z
+END:VEVENT
+BEGIN:VEVENT
+UID:682f5f82-ec9f-561f-a3ab-5b5518ebd0ca
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290816T185519Z
+DTEND:20290816T192519Z
+END:VEVENT
+BEGIN:VEVENT
+UID:86d9d48d-4ebd-5598-9c70-d9d5df457b6b
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí okupácie Česko-Slovenska v roku 1968
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290821
+DTEND;VALUE=DATE:20290822
+END:VEVENT
+BEGIN:VEVENT
+UID:5aaf7f12-685e-5225-879b-751411c04aee
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Gemini
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290822T195136Z
+DTEND:20290822T202136Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a20ba7b6-d15d-5228-ac3c-cf374ee3c17c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290824T015114Z
+DTEND:20290824T022114Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ab982d66-f310-5250-b382-9746c6cca68d
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Slovenského národného povstania
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290829
+DTEND;VALUE=DATE:20290830
+END:VEVENT
+BEGIN:VEVENT
+UID:7d5d35e7-9329-576c-8b39-6cf775de8f78
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Ústavy Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20290901
+DTEND;VALUE=DATE:20290902
+END:VEVENT
+BEGIN:VEVENT
+UID:54a38787-0787-587a-8b36-98b9f09d5060
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290901T043304Z
+DTEND:20290901T050304Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4de24d01-ada1-56d4-913f-ec6b51595a21
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290908T104423Z
+DTEND:20290908T111423Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ebefe923-cab3-5bdf-a341-63fec060d220
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí holokaustu a rasového násilia
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290909
+DTEND;VALUE=DATE:20290910
+END:VEVENT
+BEGIN:VEVENT
+UID:42688e0a-be1e-5482-a052-4aa6c68fdefe
+DTSTAMP:20261225T092736Z
+SUMMARY:Sedembolestná Panna Mária
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20290915
+DTEND;VALUE=DATE:20290916
+END:VEVENT
+BEGIN:VEVENT
+UID:c616fb96-cfee-54fe-bcf4-180106a44514
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290915T012917Z
+DTEND:20290915T015917Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2bdc0160-ef47-58d7-b6ea-0977d86e9842
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň štátnej vlajky Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290918
+DTEND;VALUE=DATE:20290919
+END:VEVENT
+BEGIN:VEVENT
+UID:286c158c-c608-58b8-96ec-6b67ff8e1346
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej národnej rady
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290919
+DTEND;VALUE=DATE:20290920
+END:VEVENT
+BEGIN:VEVENT
+UID:db62a83a-44a8-5305-b385-b37726df07b6
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja proti nenávistným prejavom na deťoch
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20290922
+DTEND;VALUE=DATE:20290923
+END:VEVENT
+BEGIN:VEVENT
+UID:a69a14fc-2fa8-5fe9-a4de-081f818abedc
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290922T162919Z
+DTEND:20290922T165919Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f4aa067c-820d-5a80-9875-4d3aa9428843
+DTSTAMP:20261225T092736Z
+SUMMARY:Jesenná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20290922T173830Z
+DTEND:20290922T180830Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8013ac02-5f6e-5ba6-b1ca-69e9c5996756
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Cancer
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20290922T173830Z
+DTEND:20290922T180830Z
+END:VEVENT
+BEGIN:VEVENT
+UID:708c6c1d-0805-5876-8bea-adb4838f4f0f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20290930T205652Z
+DTEND:20290930T212652Z
+END:VEVENT
+BEGIN:VEVENT
+UID:21cb8c67-e5cc-58da-bdfb-fb1e7aecc76c
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň hrdinov Karpatsko-duklianskej operácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291006
+DTEND;VALUE=DATE:20291007
+END:VEVENT
+BEGIN:VEVENT
+UID:bb97bbc5-d3c0-55e2-9db9-0b42a5ec739b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291007T191433Z
+DTEND:20291007T194433Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3de4be1a-53af-5479-b6f2-ef7853c4e910
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň samizdatu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291012
+DTEND;VALUE=DATE:20291013
+END:VEVENT
+BEGIN:VEVENT
+UID:7beb4496-9470-5a35-9722-58f5f0508662
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291014T110853Z
+DTEND:20291014T113853Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e958c039-91d8-5fc6-8e7c-e8e5d636eff2
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291022T092734Z
+DTEND:20291022T095734Z
+END:VEVENT
+BEGIN:VEVENT
+UID:607c40f5-277f-5f00-b7f2-4e505a1b60a9
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Leo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20291023T030807Z
+DTEND:20291023T033807Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a087cb1d-de50-5582-a214-a22906560169
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň černovskej tragédie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291027
+DTEND;VALUE=DATE:20291028
+END:VEVENT
+BEGIN:VEVENT
+UID:1b06c7b1-df23-5832-b6b9-8d250f9e53b2
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku samostatného česko-slovenského štátu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20291028
+DTEND;VALUE=DATE:20291029
+END:VEVENT
+BEGIN:VEVENT
+UID:10910c72-852c-5c71-aba6-9a53c1394a63
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň narodenia Ľudovíta Štúra
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291029
+DTEND;VALUE=DATE:20291030
+END:VEVENT
+BEGIN:VEVENT
+UID:9f5199d2-cf15-586a-9d63-a35f4dd919d1
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie slovenského národa
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291030
+DTEND;VALUE=DATE:20291031
+END:VEVENT
+BEGIN:VEVENT
+UID:9744fc8a-c4d4-5191-906f-832b1ac229ce
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291030T113218Z
+DTEND:20291030T120218Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e2c16e83-1dbf-57f1-812d-3ead7a02ffeb
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň reformácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291031
+DTEND;VALUE=DATE:20291101
+END:VEVENT
+BEGIN:VEVENT
+UID:353e9665-5921-5a4e-b687-8e668858b262
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok všetkých svätých
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20291101
+DTEND;VALUE=DATE:20291102
+END:VEVENT
+BEGIN:VEVENT
+UID:7581cc59-39e5-5b7b-bc3e-f2fae57d1e28
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291106T042408Z
+DTEND:20291106T045408Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8f9e66f4-1c1b-5db7-b866-20359710a9a0
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291113T003517Z
+DTEND:20291113T010517Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a622b960-82af-5fb6-ab30-95ff07e4f93d
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja za slobodu a demokraciu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20291117
+DTEND;VALUE=DATE:20291118
+END:VEVENT
+BEGIN:VEVENT
+UID:636c3e31-d60d-517e-a320-d85a2c6bc245
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291121T040258Z
+DTEND:20291121T043258Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ae1b4d40-34f2-5765-9a4b-b577c7a38b25
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Virgo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20291122T004923Z
+DTEND:20291122T011923Z
+END:VEVENT
+BEGIN:VEVENT
+UID:46da5cc3-d197-53f4-9590-7e2f0fbf4f44
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291128T234749Z
+DTEND:20291129T001749Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2129a3e2-b03c-5e16-aecc-4a4b8cc040ed
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291205T145208Z
+DTEND:20291205T152208Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fc39502d-c592-5e3e-80c1-15eb6066dbcc
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291212T174930Z
+DTEND:20291212T181930Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d47949b8-6c07-51b0-84d4-d89cdb5272ff
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291220T224631Z
+DTEND:20291220T231631Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7588d2be-0a6d-548f-a917-2e2cac1d0371
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Libra
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20291221T141406Z
+DTEND:20291221T144406Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3afb3ffc-1706-5d5e-9d7a-f6521148702d
+DTSTAMP:20261225T092736Z
+SUMMARY:Zimný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20291221T141406Z
+DTEND:20291221T144406Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7d96076a-dfa6-559f-8e2b-e3904769c77a
+DTSTAMP:20261225T092736Z
+SUMMARY:Štedrý deň
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20291224
+DTEND;VALUE=DATE:20291225
+END:VEVENT
+BEGIN:VEVENT
+UID:d341ef31-8d84-5246-b2a0-33ab67853e07
+DTSTAMP:20261225T092736Z
+SUMMARY:Prvý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20291225
+DTEND;VALUE=DATE:20291226
+END:VEVENT
+BEGIN:VEVENT
+UID:fe16773f-ae90-526a-aa39-57d5eb69a96e
+DTSTAMP:20261225T092736Z
+SUMMARY:Druhý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20291226
+DTEND;VALUE=DATE:20291227
+END:VEVENT
+BEGIN:VEVENT
+UID:95bf45c5-59af-5b63-bded-b145ac4d1fa6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20291228T094906Z
+DTEND:20291228T101906Z
+END:VEVENT
+BEGIN:VEVENT
+UID:45d911c2-526e-5da2-97c0-ecf1af7215bc
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20291230
+DTEND;VALUE=DATE:20291231
+END:VEVENT
+BEGIN:VEVENT
+UID:038f5c20-1f56-59e3-981f-51963429ddc5
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300101
+DTEND;VALUE=DATE:20300102
+END:VEVENT
+BEGIN:VEVENT
+UID:2277b836-db73-5d37-bb7b-042323f94aeb
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300104T024934Z
+DTEND:20300104T031934Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1f898d3e-ff45-54ff-a8b9-b3e273e88d04
+DTSTAMP:20261225T092736Z
+SUMMARY:Zjavenie Pána (Traja králi)
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300106
+DTEND;VALUE=DATE:20300107
+END:VEVENT
+BEGIN:VEVENT
+UID:6e9a6760-21cc-5a9e-acd1-6507052afd31
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300111T140604Z
+DTEND:20300111T143604Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1e03c2e1-3e3b-57d1-8b8b-631d9983a953
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300119T155422Z
+DTEND:20300119T162422Z
+END:VEVENT
+BEGIN:VEVENT
+UID:60756f79-1679-5c36-b470-1f865d6bc70d
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Scorpio
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300120T005423Z
+DTEND:20300120T012423Z
+END:VEVENT
+BEGIN:VEVENT
+UID:be92214b-70ff-5a71-9281-badd87e43718
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300126T181426Z
+DTEND:20300126T184426Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c95d831e-858e-5809-a319-cf23d9faebaf
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300202T160731Z
+DTEND:20300202T163731Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3208e9e3-ebe5-5cc9-87d2-4d5d9c46f726
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300210T114927Z
+DTEND:20300210T121927Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8d2f9a7c-f17e-56d1-b432-48d90c8c1441
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300218T061949Z
+DTEND:20300218T064949Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1528ae1f-f1e6-5dca-b27b-50d1bbf60d0a
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Sagittarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300218T145956Z
+DTEND:20300218T152956Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d933de42-e3c1-5280-a601-9760c032c173
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300225T015743Z
+DTEND:20300225T022743Z
+END:VEVENT
+BEGIN:VEVENT
+UID:70d357bb-c845-586b-b922-e97dccaefe13
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300304T063440Z
+DTEND:20300304T070440Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0eabfe8f-757d-5e3b-8269-a7c0a32720c9
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí pandémie COVID-19
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300306
+DTEND;VALUE=DATE:20300307
+END:VEVENT
+BEGIN:VEVENT
+UID:dde12d55-e9df-5a30-89c6-93cc679c270d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300312T084737Z
+DTEND:20300312T091737Z
+END:VEVENT
+BEGIN:VEVENT
+UID:78742295-11c7-5539-93e1-54a7ad5d7cdd
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300319T175630Z
+DTEND:20300319T182630Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4e455e95-d374-5141-acac-050a3c9a2c4d
+DTSTAMP:20261225T092736Z
+SUMMARY:Jarná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20300320T135205Z
+DTEND:20300320T142205Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6269f03b-5fc4-54e2-a8db-e50378da10e3
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Capricorn
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300320T135205Z
+DTEND:20300320T142205Z
+END:VEVENT
+BEGIN:VEVENT
+UID:28115ea4-e016-568c-a63f-148c7d6b4b27
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň zápasu za ľudské práva
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300325
+DTEND;VALUE=DATE:20300326
+END:VEVENT
+BEGIN:VEVENT
+UID:33db67ec-233e-5dbb-bd2f-f3aba345b227
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300326T095124Z
+DTEND:20300326T102124Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ec47bc80-88a3-5998-998d-3b29f45ff9c3
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300402T220233Z
+DTEND:20300402T223233Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f0f06ec4-1231-584a-8455-a4d4eaf136c7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300411T025654Z
+DTEND:20300411T032654Z
+END:VEVENT
+BEGIN:VEVENT
+UID:19352835-4a66-55d9-867e-89b70a4208a9
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň nespravodlivo stíhaných
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300413
+DTEND;VALUE=DATE:20300414
+END:VEVENT
+BEGIN:VEVENT
+UID:94e3b49a-f6e5-51f8-8f05-a731e044d70d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300418T032002Z
+DTEND:20300418T035002Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8946acee-e7cd-5180-b329-f70729432de1
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľký piatok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300419
+DTEND;VALUE=DATE:20300420
+END:VEVENT
+BEGIN:VEVENT
+UID:a13a976d-1db3-54e1-93f0-5a6827d82a51
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aquarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300420T004334Z
+DTEND:20300420T011334Z
+END:VEVENT
+BEGIN:VEVENT
+UID:8a582fce-ed38-5a52-ac41-7806f90a98d9
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočná nedeľa
+CATEGORIES:Kresťanské sviatky
+DESCRIPTION:Veľkonočná nedeľa.
+DTSTART;VALUE=DATE:20300421
+DTEND;VALUE=DATE:20300422
+END:VEVENT
+BEGIN:VEVENT
+UID:8033f6f1-30ee-5543-90f3-c18fa75d3fb7
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočný pondelok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300422
+DTEND;VALUE=DATE:20300423
+END:VEVENT
+BEGIN:VEVENT
+UID:de6fe574-f703-5cfa-8412-a33fc2fbee65
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300424T183900Z
+DTEND:20300424T190900Z
+END:VEVENT
+BEGIN:VEVENT
+UID:38e0b5d9-34f4-5b9a-9f80-68524e2ac09d
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok práce
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+END:VEVENT
+BEGIN:VEVENT
+UID:cb28457c-56cb-5e01-9aa0-ad549da268d0
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pristúpenia Slovenskej republiky k Európskej únii
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300501
+DTEND;VALUE=DATE:20300502
+END:VEVENT
+BEGIN:VEVENT
+UID:d12e3362-dccd-5f12-8e8b-5204aea445d8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300502T141210Z
+DTEND:20300502T144210Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6b9e572e-23de-5ec7-937e-5682bec8c0d9
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie úmrtia M. R. Štefánika
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300504
+DTEND;VALUE=DATE:20300505
+END:VEVENT
+BEGIN:VEVENT
+UID:d9b8b36d-e8e4-5885-ac0f-1e5e3dc7409d
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň víťazstva nad fašizmom
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300508
+DTEND;VALUE=DATE:20300509
+END:VEVENT
+BEGIN:VEVENT
+UID:3a24a517-bcfd-548b-88f6-4d968c10cf1b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300510T171130Z
+DTEND:20300510T174130Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1ccdc887-2223-5b78-a5be-5540fe30d471
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300517T111909Z
+DTEND:20300517T114909Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c90afc99-ef53-5f1f-93b2-3843d5f0adc1
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Pisces
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300520T234105Z
+DTEND:20300521T001105Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5a5922d0-ae31-5daa-9b82-c0819c4874c2
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300524T045729Z
+DTEND:20300524T052729Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1d62f677-a419-538b-91a5-674987190e8f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300601T062121Z
+DTEND:20300601T065121Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6667abfc-9b55-5e86-a28e-61140dd6b325
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Memoranda národa slovenského
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300607
+DTEND;VALUE=DATE:20300608
+END:VEVENT
+BEGIN:VEVENT
+UID:4ca23933-8a02-5ce5-9de7-f4f5ecfca91e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300609T033546Z
+DTEND:20300609T040546Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4d3ae10d-d664-5744-8988-9400ac0f7852
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300615T184101Z
+DTEND:20300615T191101Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6d0f5274-6dfe-5231-8afb-5f2d4c1329a4
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň odchodu okupačných vojsk sovietskej armády
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300621
+DTEND;VALUE=DATE:20300622
+END:VEVENT
+BEGIN:VEVENT
+UID:e0d76094-10f4-5297-9e3a-23b70e06c079
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aries
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300621T073118Z
+DTEND:20300621T080118Z
+END:VEVENT
+BEGIN:VEVENT
+UID:40b5c189-ce4d-5639-bc64-c07a41186cbb
+DTSTAMP:20261225T092736Z
+SUMMARY:Letný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20300621T073118Z
+DTEND:20300621T080118Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0a0b96e3-5812-5cfe-846d-b964093af94a
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300622T171943Z
+DTEND:20300622T174943Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fbcb54e0-ba9d-59e1-b7eb-df96c35dae0e
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pamiatky obetí komunistického režimu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300624
+DTEND;VALUE=DATE:20300625
+END:VEVENT
+BEGIN:VEVENT
+UID:0ddee7e2-f868-5eaf-bfc2-9aa5d6b4e5c6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300630T213429Z
+DTEND:20300630T220429Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0d22d28a-36fb-5ff5-a2b7-d4814d0c0e63
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok svätého Cyrila a svätého Metoda
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300705
+DTEND;VALUE=DATE:20300706
+END:VEVENT
+BEGIN:VEVENT
+UID:40318ef7-29c4-52e9-ade4-d66fb8abb179
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Slovákov žijúcich v zahraničí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300705
+DTEND;VALUE=DATE:20300706
+END:VEVENT
+BEGIN:VEVENT
+UID:e1452cb4-9b6f-57b3-adf6-b2f5179a1ed7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300708T110153Z
+DTEND:20300708T113153Z
+END:VEVENT
+BEGIN:VEVENT
+UID:eaf774e7-98ab-5c5f-80f2-21ad2e125c27
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300715T021200Z
+DTEND:20300715T024200Z
+END:VEVENT
+BEGIN:VEVENT
+UID:05bd7ce4-daf7-5cf9-ad47-23022f5f6515
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie o zvrchovanosti Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300717
+DTEND;VALUE=DATE:20300718
+END:VEVENT
+BEGIN:VEVENT
+UID:f05ede37-1061-5f6e-9cb7-0ecff6f772e8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300722T080735Z
+DTEND:20300722T083735Z
+END:VEVENT
+BEGIN:VEVENT
+UID:602ab976-5374-5f83-803d-1512d39731bb
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Taurus
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300722T182453Z
+DTEND:20300722T185453Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b0f15670-22a4-5d5b-9c5b-18e90a022b2d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300730T111100Z
+DTEND:20300730T114100Z
+END:VEVENT
+BEGIN:VEVENT
+UID:58ecae88-c235-5e20-8d55-10f9aa418b1e
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Matice slovenskej
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300804
+DTEND;VALUE=DATE:20300805
+END:VEVENT
+BEGIN:VEVENT
+UID:c52fca5a-7981-5b01-8482-ec89543f5753
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300806T164243Z
+DTEND:20300806T171243Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6dc41d-bf4d-5719-b0fa-69dfefb52c50
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí banských nešťastí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300810
+DTEND;VALUE=DATE:20300811
+END:VEVENT
+BEGIN:VEVENT
+UID:450622d9-666f-5ebb-83ba-94cdec92c775
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300813T104425Z
+DTEND:20300813T111425Z
+END:VEVENT
+BEGIN:VEVENT
+UID:30459e2d-1dd9-56d2-a7ed-c2dc22ce5f12
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí okupácie Česko-Slovenska v roku 1968
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300821
+DTEND;VALUE=DATE:20300822
+END:VEVENT
+BEGIN:VEVENT
+UID:ff79c905-c58b-569c-af56-29366808f77b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300821T011527Z
+DTEND:20300821T014527Z
+END:VEVENT
+BEGIN:VEVENT
+UID:679901e8-d453-5869-acf2-0dc2e48d7b2f
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Gemini
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300823T013623Z
+DTEND:20300823T020623Z
+END:VEVENT
+BEGIN:VEVENT
+UID:94cd63f8-9f14-555d-9d6b-c1116b3a722b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300828T230722Z
+DTEND:20300828T233722Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c12226ce-8767-5a9d-ae12-c5c2bc735470
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Slovenského národného povstania
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300829
+DTEND;VALUE=DATE:20300830
+END:VEVENT
+BEGIN:VEVENT
+UID:c0695220-b9aa-50b5-b8e4-fb58337fecf4
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Ústavy Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20300901
+DTEND;VALUE=DATE:20300902
+END:VEVENT
+BEGIN:VEVENT
+UID:fa6e800e-bc33-54d9-b47a-0486e97672f2
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300904T215536Z
+DTEND:20300904T222536Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a159c1ea-8721-52b9-a0d0-dee1adf7d680
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí holokaustu a rasového násilia
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300909
+DTEND;VALUE=DATE:20300910
+END:VEVENT
+BEGIN:VEVENT
+UID:f349258d-95e3-5e4e-8a75-d6469199f1de
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300911T211756Z
+DTEND:20300911T214756Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fea8aafd-b264-5622-8cfa-ed9e6c17ef53
+DTSTAMP:20261225T092736Z
+SUMMARY:Sedembolestná Panna Mária
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20300915
+DTEND;VALUE=DATE:20300916
+END:VEVENT
+BEGIN:VEVENT
+UID:26218048-f1f5-57c3-b718-c44a6e7e97d1
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň štátnej vlajky Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300918
+DTEND;VALUE=DATE:20300919
+END:VEVENT
+BEGIN:VEVENT
+UID:1a799195-73ca-5aad-9a0a-5341176e8509
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej národnej rady
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300919
+DTEND;VALUE=DATE:20300920
+END:VEVENT
+BEGIN:VEVENT
+UID:00553d57-d738-5c00-9e04-9339c3da760f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300919T195632Z
+DTEND:20300919T202632Z
+END:VEVENT
+BEGIN:VEVENT
+UID:868d333c-a380-5168-b836-facc09a80946
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja proti nenávistným prejavom na deťoch
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20300922
+DTEND;VALUE=DATE:20300923
+END:VEVENT
+BEGIN:VEVENT
+UID:7aee340f-f19a-5a41-b8ae-1555c439ecb5
+DTSTAMP:20261225T092736Z
+SUMMARY:Jesenná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20300922T232653Z
+DTEND:20300922T235653Z
+END:VEVENT
+BEGIN:VEVENT
+UID:708d00cc-920e-5bd5-8576-a3ecb11ad783
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Cancer
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20300922T232653Z
+DTEND:20300922T235653Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e5026ec4-fd44-52dc-8bbe-d7461884b7cc
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20300927T095441Z
+DTEND:20300927T102441Z
+END:VEVENT
+BEGIN:VEVENT
+UID:74f3a2ec-8f38-5863-9caf-18e95a650804
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301004T035611Z
+DTEND:20301004T042611Z
+END:VEVENT
+BEGIN:VEVENT
+UID:232008c2-47e7-5cc1-b09d-d2e03cecfb65
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň hrdinov Karpatsko-duklianskej operácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301006
+DTEND;VALUE=DATE:20301007
+END:VEVENT
+BEGIN:VEVENT
+UID:c2214b89-f128-5ea1-8884-b21cd1c97cc4
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301011T104651Z
+DTEND:20301011T111651Z
+END:VEVENT
+BEGIN:VEVENT
+UID:94bcf007-e4f6-5030-bb59-671af3c9138e
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň samizdatu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301012
+DTEND;VALUE=DATE:20301013
+END:VEVENT
+BEGIN:VEVENT
+UID:76539b9f-5685-56cf-89f3-9e2c457c1a74
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301019T145023Z
+DTEND:20301019T152023Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b682f366-e7fb-5f52-878c-82ace8530c00
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Leo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20301023T090033Z
+DTEND:20301023T093033Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b5d0874d-a89e-5cc1-9e08-4616285c2a21
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301026T201700Z
+DTEND:20301026T204700Z
+END:VEVENT
+BEGIN:VEVENT
+UID:68753b81-f4f4-5a06-a959-3931f99ac959
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň černovskej tragédie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301027
+DTEND;VALUE=DATE:20301028
+END:VEVENT
+BEGIN:VEVENT
+UID:17db82a2-759c-538e-9221-6a214d208cdd
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku samostatného česko-slovenského štátu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20301028
+DTEND;VALUE=DATE:20301029
+END:VEVENT
+BEGIN:VEVENT
+UID:5557b9d8-181e-5151-aed4-7a6e1e073ecc
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň narodenia Ľudovíta Štúra
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301029
+DTEND;VALUE=DATE:20301030
+END:VEVENT
+BEGIN:VEVENT
+UID:c52454e7-8ce2-5e36-a27d-c2a158b60c92
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie slovenského národa
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301030
+DTEND;VALUE=DATE:20301031
+END:VEVENT
+BEGIN:VEVENT
+UID:734ab8bb-ac30-57de-a4a8-cbde67f47332
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň reformácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301031
+DTEND;VALUE=DATE:20301101
+END:VEVENT
+BEGIN:VEVENT
+UID:e5899972-18bc-508c-bf4f-34698a7e7b73
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok všetkých svätých
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20301101
+DTEND;VALUE=DATE:20301102
+END:VEVENT
+BEGIN:VEVENT
+UID:0fd86d0e-e4c3-50ec-a1a9-2775ed2f39e5
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301102T115601Z
+DTEND:20301102T122601Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4dcb1b47-8340-56b5-9988-57c0decebe96
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301110T033019Z
+DTEND:20301110T040019Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3a553c6f-5396-5df9-bb3a-e6e4768fc097
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja za slobodu a demokraciu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20301117
+DTEND;VALUE=DATE:20301118
+END:VEVENT
+BEGIN:VEVENT
+UID:0e1af9e5-98b9-5d9a-9ae8-2a73e9e29e4d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301118T083221Z
+DTEND:20301118T090221Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f8704c73-d25d-5705-b4a7-d36392450632
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Virgo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20301122T064436Z
+DTEND:20301122T071436Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ea40f7d1-bd9b-5ebb-9add-1ccbc2ad13c9
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301125T064630Z
+DTEND:20301125T071630Z
+END:VEVENT
+BEGIN:VEVENT
+UID:79d3b166-a1f1-5a7b-b8f9-c8f817559158
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301201T225653Z
+DTEND:20301201T232653Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a342976b-cc3c-50c8-a8f6-d6fe9868d4e6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301209T224028Z
+DTEND:20301209T231028Z
+END:VEVENT
+BEGIN:VEVENT
+UID:178bfefd-a140-52c6-bb88-8266432f5a9f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301218T000113Z
+DTEND:20301218T003113Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9ca58e71-b8eb-5bd5-b4b7-2468ef899922
+DTSTAMP:20261225T092736Z
+SUMMARY:Zimný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20301221T200937Z
+DTEND:20301221T203937Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b1deae29-8ef4-507e-b37f-8e0d31e2aa89
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Libra
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20301221T200937Z
+DTEND:20301221T203937Z
+END:VEVENT
+BEGIN:VEVENT
+UID:99f54c99-38d6-5cbf-b04a-963647833ccc
+DTSTAMP:20261225T092736Z
+SUMMARY:Štedrý deň
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20301224
+DTEND;VALUE=DATE:20301225
+END:VEVENT
+BEGIN:VEVENT
+UID:fccc2076-989b-5510-889c-f5eb2a45a96c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301224T173214Z
+DTEND:20301224T180214Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ac35dbc2-f91e-57d9-82fe-8f4ced8f67f4
+DTSTAMP:20261225T092736Z
+SUMMARY:Prvý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20301225
+DTEND;VALUE=DATE:20301226
+END:VEVENT
+BEGIN:VEVENT
+UID:4cfaf28d-405d-55cf-96d4-771d6c5085fd
+DTSTAMP:20261225T092736Z
+SUMMARY:Druhý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20301226
+DTEND;VALUE=DATE:20301227
+END:VEVENT
+BEGIN:VEVENT
+UID:26138607-630d-5d01-9d86-07626cc347bb
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20301230
+DTEND;VALUE=DATE:20301231
+END:VEVENT
+BEGIN:VEVENT
+UID:ba06f94f-7bf7-5d1e-891f-d7622ee5654d
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20301231T133610Z
+DTEND:20301231T140610Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d128d9d9-c637-5eb3-b4c0-6b520ff40291
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310101
+DTEND;VALUE=DATE:20310102
+END:VEVENT
+BEGIN:VEVENT
+UID:132d1e9b-ea32-51c0-8525-1ee1fb96b170
+DTSTAMP:20261225T092736Z
+SUMMARY:Zjavenie Pána (Traja králi)
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310106
+DTEND;VALUE=DATE:20310107
+END:VEVENT
+BEGIN:VEVENT
+UID:c4281350-618a-5617-829d-b4c8d98118b6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310108T182551Z
+DTEND:20310108T185551Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ef3d966c-2d2e-5916-8527-b0603318a3a7
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310116T124716Z
+DTEND:20310116T131716Z
+END:VEVENT
+BEGIN:VEVENT
+UID:2b0b730e-9ff5-50a3-ae34-bd2b216153b1
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Scorpio
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310120T064758Z
+DTEND:20310120T071758Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a58eac8c-eb9c-53d6-869d-dbd20625d76e
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310123T043101Z
+DTEND:20310123T050101Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9f3926d5-9b4b-56f2-be23-cf4154fe3ced
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310130T074307Z
+DTEND:20310130T081307Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e4b9a418-c844-5ddf-bc1d-5f827ca81a70
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310207T124613Z
+DTEND:20310207T131613Z
+END:VEVENT
+BEGIN:VEVENT
+UID:785cf88c-2679-5e55-bc86-a4fd2552f866
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310214T224949Z
+DTEND:20310214T231949Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3f62fb6f-1986-548a-82bd-8d123803e442
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Sagittarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310218T205055Z
+DTEND:20310218T212055Z
+END:VEVENT
+BEGIN:VEVENT
+UID:58c9f1db-ee0d-5e21-a18a-662cdaefa1c9
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310221T154852Z
+DTEND:20310221T161852Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c9cf007a-f259-5a78-8b86-a7d40d3e3207
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310301T040215Z
+DTEND:20310301T043215Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a2265b02-7538-55a4-ab11-39098ae94038
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí pandémie COVID-19
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310306
+DTEND;VALUE=DATE:20310307
+END:VEVENT
+BEGIN:VEVENT
+UID:d40d9c57-f1b4-52fd-bac0-800f58124828
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310309T042940Z
+DTEND:20310309T045940Z
+END:VEVENT
+BEGIN:VEVENT
+UID:4963528f-d6aa-54a0-9cad-53b1289048ab
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310316T063549Z
+DTEND:20310316T070549Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b7b16343-5267-54c8-9159-106abe0d2f9a
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Capricorn
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310320T194058Z
+DTEND:20310320T201058Z
+END:VEVENT
+BEGIN:VEVENT
+UID:24b372d2-8445-572a-8fb8-c2d9de442873
+DTSTAMP:20261225T092736Z
+SUMMARY:Jarná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20310320T194058Z
+DTEND:20310320T201058Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1f7b9ae4-a163-5a8f-959e-89d497deae11
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310323T034906Z
+DTEND:20310323T041906Z
+END:VEVENT
+BEGIN:VEVENT
+UID:a12b06cd-dd20-56b8-9765-6ea8a417a95e
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň zápasu za ľudské práva
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310325
+DTEND;VALUE=DATE:20310326
+END:VEVENT
+BEGIN:VEVENT
+UID:6bb65739-2db8-5b5a-8e13-0ffda4034639
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310331T003216Z
+DTEND:20310331T010216Z
+END:VEVENT
+BEGIN:VEVENT
+UID:40e0bad1-4b01-57c3-b47e-299cb1847b6f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310407T172120Z
+DTEND:20310407T175120Z
+END:VEVENT
+BEGIN:VEVENT
+UID:43145eeb-a6ee-5559-889a-aae9ca64d214
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľký piatok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310411
+DTEND;VALUE=DATE:20310412
+END:VEVENT
+BEGIN:VEVENT
+UID:fc65ddca-b532-57eb-8954-127ee9ddb8be
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočná nedeľa
+CATEGORIES:Kresťanské sviatky
+DESCRIPTION:Veľkonočná nedeľa.
+DTSTART;VALUE=DATE:20310413
+DTEND;VALUE=DATE:20310414
+END:VEVENT
+BEGIN:VEVENT
+UID:70b972e3-dffb-5393-a6b6-4c51a3f0f916
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň nespravodlivo stíhaných
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310413
+DTEND;VALUE=DATE:20310414
+END:VEVENT
+BEGIN:VEVENT
+UID:cce5ea6c-cf59-5d7f-8d89-d2a28ca7a1ae
+DTSTAMP:20261225T092736Z
+SUMMARY:Veľkonočný pondelok
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310414
+DTEND;VALUE=DATE:20310415
+END:VEVENT
+BEGIN:VEVENT
+UID:0c259edb-2f77-570c-81ca-6d4caf0b066f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310414T125753Z
+DTEND:20310414T132753Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fee12c3d-1858-5a7e-a7be-ada1748ae5c9
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aquarius
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310420T063114Z
+DTEND:20310420T070114Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0d60dfea-dfbc-5240-aefa-284cf3c4b817
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310421T165706Z
+DTEND:20310421T172706Z
+END:VEVENT
+BEGIN:VEVENT
+UID:602c802e-05b5-5081-9ce1-e9432c907af2
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310429T191928Z
+DTEND:20310429T194928Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e118aa8c-847e-54cb-9b5f-c9a81de557a7
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok práce
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310501
+DTEND;VALUE=DATE:20310502
+END:VEVENT
+BEGIN:VEVENT
+UID:021e1352-a792-57d1-82c6-d9defc44ff9f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pristúpenia Slovenskej republiky k Európskej únii
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310501
+DTEND;VALUE=DATE:20310502
+END:VEVENT
+BEGIN:VEVENT
+UID:f0b94c7a-6079-5a15-88ef-d00bdc7aeef8
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie úmrtia M. R. Štefánika
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310504
+DTEND;VALUE=DATE:20310505
+END:VEVENT
+BEGIN:VEVENT
+UID:75d68b17-5a35-5aba-9073-43a51e8500d9
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310507T033953Z
+DTEND:20310507T040953Z
+END:VEVENT
+BEGIN:VEVENT
+UID:d6a95d41-6f56-53c7-812d-82617dad3a35
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň víťazstva nad fašizmom
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310508
+DTEND;VALUE=DATE:20310509
+END:VEVENT
+BEGIN:VEVENT
+UID:8d17b4db-7b70-53c4-b3f5-bf7fc29a07d0
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310513T190658Z
+DTEND:20310513T193658Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6177df79-31ef-5b3a-aa96-ab725c060564
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Pisces
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310521T052755Z
+DTEND:20310521T055755Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6b8b54f8-3be6-5b16-9db6-d2481f543ad3
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310521T071713Z
+DTEND:20310521T074713Z
+END:VEVENT
+BEGIN:VEVENT
+UID:eb856051-39f6-55f4-bbb2-336ed737d293
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310529T111936Z
+DTEND:20310529T114936Z
+END:VEVENT
+BEGIN:VEVENT
+UID:59e987f9-37e3-5812-a909-8be7b62dd822
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310605T115833Z
+DTEND:20310605T122833Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fdfb6bfa-28fd-5fa3-90cf-9973fb9fa529
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Memoranda národa slovenského
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310607
+DTEND;VALUE=DATE:20310608
+END:VEVENT
+BEGIN:VEVENT
+UID:76f5afb4-b9f4-5c78-8ab9-902f3116dfc9
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310612T022040Z
+DTEND:20310612T025040Z
+END:VEVENT
+BEGIN:VEVENT
+UID:44da0942-9f77-5434-8929-0bfa072816b6
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310619T222443Z
+DTEND:20310619T225443Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5926ffd2-05ff-52cb-bfc5-6e8c208b8a15
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň odchodu okupačných vojsk sovietskej armády
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310621
+DTEND;VALUE=DATE:20310622
+END:VEVENT
+BEGIN:VEVENT
+UID:878b91e9-cbb9-51a7-aaa5-0fc0a0c951a8
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Aries
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310621T131708Z
+DTEND:20310621T134708Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c5ccccb2-c622-5f41-ad62-6c2c8ed2f584
+DTSTAMP:20261225T092736Z
+SUMMARY:Letný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20310621T131708Z
+DTEND:20310621T134708Z
+END:VEVENT
+BEGIN:VEVENT
+UID:3df1d1e0-2ea3-50a1-92eb-093af96e48a3
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň pamiatky obetí komunistického režimu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310624
+DTEND;VALUE=DATE:20310625
+END:VEVENT
+BEGIN:VEVENT
+UID:fb3becf2-0bce-55ea-b31d-61bf90c45787
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310628T001902Z
+DTEND:20310628T004902Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bf260e86-736e-5e2b-90ba-06042dba9f87
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310704T190122Z
+DTEND:20310704T193122Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c79f680c-5793-5066-9bc2-c3c50a034d94
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok svätého Cyrila a svätého Metoda
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310705
+DTEND;VALUE=DATE:20310706
+END:VEVENT
+BEGIN:VEVENT
+UID:c757d36b-5856-5120-9aae-aedeaaf2705b
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Slovákov žijúcich v zahraničí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310705
+DTEND;VALUE=DATE:20310706
+END:VEVENT
+BEGIN:VEVENT
+UID:6db8a7f7-8185-5993-8727-99124d9e0949
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310711T114951Z
+DTEND:20310711T121951Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5294259e-67bb-50e3-86cb-96dab0216972
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie o zvrchovanosti Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310717
+DTEND;VALUE=DATE:20310718
+END:VEVENT
+BEGIN:VEVENT
+UID:fc008ba8-7455-5196-bd73-25e3cef61ac8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310719T134015Z
+DTEND:20310719T141015Z
+END:VEVENT
+BEGIN:VEVENT
+UID:057cf001-b9cc-5825-aed0-1faa4c7ff972
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Taurus
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310723T001028Z
+DTEND:20310723T004028Z
+END:VEVENT
+BEGIN:VEVENT
+UID:40f2191c-9b9d-5895-b2cd-1649d90a77ea
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310727T103447Z
+DTEND:20310727T110447Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5deec9ad-9a14-5915-a90a-cf4e5e80883b
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310803T014538Z
+DTEND:20310803T021538Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bd83119b-dce5-5fda-9aef-0e0594e2b45f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Matice slovenskej
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310804
+DTEND;VALUE=DATE:20310805
+END:VEVENT
+BEGIN:VEVENT
+UID:1be3b252-125e-5036-bc60-91712e35dd69
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí banských nešťastí
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310810
+DTEND;VALUE=DATE:20310811
+END:VEVENT
+BEGIN:VEVENT
+UID:cc54f980-249f-5d9d-83f9-648f074deaa8
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310810T002341Z
+DTEND:20310810T005341Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e1bdf22c-8f91-5057-b1fd-bceb52ac178f
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310818T043219Z
+DTEND:20310818T050219Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e08e6af8-92e3-59a3-b85f-dacee52b6965
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí okupácie Česko-Slovenska v roku 1968
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310821
+DTEND;VALUE=DATE:20310822
+END:VEVENT
+BEGIN:VEVENT
+UID:ecc37dde-ca80-50cd-8d3d-4dbde32701e6
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Gemini
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310823T072319Z
+DTEND:20310823T075319Z
+END:VEVENT
+BEGIN:VEVENT
+UID:bdfd2f41-3212-544d-a8e1-d95db8f30797
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310825T183944Z
+DTEND:20310825T190944Z
+END:VEVENT
+BEGIN:VEVENT
+UID:fcfedfdf-303a-5f35-9a77-9dcb4f95e892
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Slovenského národného povstania
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310829
+DTEND;VALUE=DATE:20310830
+END:VEVENT
+BEGIN:VEVENT
+UID:5fe5876a-d61c-5d72-8c73-0237ff1db21b
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň Ústavy Slovenskej republiky
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20310901
+DTEND;VALUE=DATE:20310902
+END:VEVENT
+BEGIN:VEVENT
+UID:7aeb7588-a9d6-5d5c-9b20-bf5a81508504
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310901T092032Z
+DTEND:20310901T095032Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6016dc73-1c96-5159-ac3e-034f894840ce
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310908T161425Z
+DTEND:20310908T164425Z
+END:VEVENT
+BEGIN:VEVENT
+UID:6ce50a0f-a453-5ec0-900f-c72bc68394e4
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň obetí holokaustu a rasového násilia
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310909
+DTEND;VALUE=DATE:20310910
+END:VEVENT
+BEGIN:VEVENT
+UID:64550cad-4f76-5ac5-bf8b-1f98e32d74bb
+DTSTAMP:20261225T092736Z
+SUMMARY:Sedembolestná Panna Mária
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20310915
+DTEND;VALUE=DATE:20310916
+END:VEVENT
+BEGIN:VEVENT
+UID:77348036-2d19-5fc9-ae94-de40bb378842
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310916T184654Z
+DTEND:20310916T191654Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0df90810-51d2-5a4f-bed1-4df224a43408
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň štátnej vlajky Slovenskej republiky
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310918
+DTEND;VALUE=DATE:20310919
+END:VEVENT
+BEGIN:VEVENT
+UID:479bdf50-b723-5c2d-ab3b-6ca840c1b02f
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku Slovenskej národnej rady
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310919
+DTEND;VALUE=DATE:20310920
+END:VEVENT
+BEGIN:VEVENT
+UID:ebc543ba-e76b-5e9b-82ee-ddec80b82a2b
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja proti nenávistným prejavom na deťoch
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20310922
+DTEND;VALUE=DATE:20310923
+END:VEVENT
+BEGIN:VEVENT
+UID:d978d6e3-27e8-52bb-a6a3-9a5e19800514
+DTSTAMP:20261225T092736Z
+SUMMARY:Jesenná rovnodennosť
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20310923T051518Z
+DTEND:20310923T054518Z
+END:VEVENT
+BEGIN:VEVENT
+UID:50d5c73d-a3d7-5a22-a99e-5931cae78ec3
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Cancer
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20310923T051518Z
+DTEND:20310923T054518Z
+END:VEVENT
+BEGIN:VEVENT
+UID:e6154c7b-56dd-52fd-bdc3-2c26f30c4068
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310924T011947Z
+DTEND:20310924T014947Z
+END:VEVENT
+BEGIN:VEVENT
+UID:07b639e0-e1b9-5271-8195-3752f741c545
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20310930T185753Z
+DTEND:20310930T192753Z
+END:VEVENT
+BEGIN:VEVENT
+UID:ca739057-3541-5639-a428-0f87b7f83925
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň hrdinov Karpatsko-duklianskej operácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311006
+DTEND;VALUE=DATE:20311007
+END:VEVENT
+BEGIN:VEVENT
+UID:9a150cfc-0632-507b-95fa-c23187efce40
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311008T105015Z
+DTEND:20311008T112015Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7ee7413a-e713-5299-b9f6-65498a30d8ee
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň samizdatu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311012
+DTEND;VALUE=DATE:20311013
+END:VEVENT
+BEGIN:VEVENT
+UID:5f736b78-a533-5de7-bcbe-e4b0317cef61
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311016T082045Z
+DTEND:20311016T085045Z
+END:VEVENT
+BEGIN:VEVENT
+UID:f0bf1d38-2644-5e22-b7bd-47b3ed1e5065
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311023T073628Z
+DTEND:20311023T080628Z
+END:VEVENT
+BEGIN:VEVENT
+UID:0fadc5e7-9152-5b71-a1a5-bf8764d46a16
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Leo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20311023T144927Z
+DTEND:20311023T151927Z
+END:VEVENT
+BEGIN:VEVENT
+UID:5589850e-6dac-5570-84f1-b66810cc19d7
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň černovskej tragédie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311027
+DTEND;VALUE=DATE:20311028
+END:VEVENT
+BEGIN:VEVENT
+UID:4c147dd2-e7f0-52a3-9948-854519ca2aa5
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vzniku samostatného česko-slovenského štátu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20311028
+DTEND;VALUE=DATE:20311029
+END:VEVENT
+BEGIN:VEVENT
+UID:c79c2ad5-0815-5f2e-a24a-c775b33b9710
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň narodenia Ľudovíta Štúra
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311029
+DTEND;VALUE=DATE:20311030
+END:VEVENT
+BEGIN:VEVENT
+UID:0fe97587-8c14-5290-ad31-91ae4b648cdb
+DTSTAMP:20261225T092736Z
+SUMMARY:Výročie Deklarácie slovenského národa
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311030
+DTEND;VALUE=DATE:20311031
+END:VEVENT
+BEGIN:VEVENT
+UID:d7820958-194b-506a-9049-1fb1ac766756
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311030T073243Z
+DTEND:20311030T080243Z
+END:VEVENT
+BEGIN:VEVENT
+UID:12b0f783-0a01-58d5-afc9-e1194e41bd28
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň reformácie
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311031
+DTEND;VALUE=DATE:20311101
+END:VEVENT
+BEGIN:VEVENT
+UID:d29c6699-f2fd-5897-b416-6b9c728cc83b
+DTSTAMP:20261225T092736Z
+SUMMARY:Sviatok všetkých svätých
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20311101
+DTEND;VALUE=DATE:20311102
+END:VEVENT
+BEGIN:VEVENT
+UID:55bf39d2-b4e8-5579-a7a0-9eaeb2491332
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311107T070217Z
+DTEND:20311107T073217Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b0d1b15d-0df6-5f03-844a-a83c131463d2
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311114T210938Z
+DTEND:20311114T213938Z
+END:VEVENT
+BEGIN:VEVENT
+UID:9f53f908-8358-5eba-ab37-651aa677a9a1
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň boja za slobodu a demokraciu
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Štátny sviatok\; bežný pracovný deň.
+DTSTART;VALUE=DATE:20311117
+DTEND;VALUE=DATE:20311118
+END:VEVENT
+BEGIN:VEVENT
+UID:21370a12-e49b-5374-b5e3-26c2a2fe2d81
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311121T144455Z
+DTEND:20311121T151455Z
+END:VEVENT
+BEGIN:VEVENT
+UID:917c846f-574e-5e78-9a43-bd282a29944c
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Virgo
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20311122T123237Z
+DTEND:20311122T130237Z
+END:VEVENT
+BEGIN:VEVENT
+UID:c33c70a1-2930-5ae6-a5e5-e6c1604c88d1
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311128T231829Z
+DTEND:20311128T234829Z
+END:VEVENT
+BEGIN:VEVENT
+UID:34a29fd7-9035-5c44-a7ab-cc3d589e0db9
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Posledná štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311207T031943Z
+DTEND:20311207T034943Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1280500d-a7b9-5219-87c0-3c8a56c8798c
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Nov
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311214T090549Z
+DTEND:20311214T093549Z
+END:VEVENT
+BEGIN:VEVENT
+UID:afeecafc-7a8d-54bd-9b94-9edb67367f69
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Prvá štvrť
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311221T000033Z
+DTEND:20311221T003033Z
+END:VEVENT
+BEGIN:VEVENT
+UID:b6111697-96db-5f54-a98c-edfdeb6e5c18
+DTSTAMP:20261225T092736Z
+SUMMARY:Sun enters Libra
+CATEGORIES:Zodiac transitions
+DESCRIPTION:Exact tropical zodiac ingress: the Sun enters this sign by ecl
+ iptic longitude.
+DTSTART:20311222T015533Z
+DTEND:20311222T022533Z
+END:VEVENT
+BEGIN:VEVENT
+UID:1c0c609d-e2c1-5c63-94e8-1b021b7f6063
+DTSTAMP:20261225T092736Z
+SUMMARY:Zimný slnovrat
+CATEGORIES:Ročné obdobia
+DESCRIPTION:Astronomický začiatok ročného obdobia\; presný okamih.
+DTSTART:20311222T015533Z
+DTEND:20311222T022533Z
+END:VEVENT
+BEGIN:VEVENT
+UID:7a06f136-3f39-5f44-81ff-c33b59188da8
+DTSTAMP:20261225T092736Z
+SUMMARY:Štedrý deň
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20311224
+DTEND;VALUE=DATE:20311225
+END:VEVENT
+BEGIN:VEVENT
+UID:c764f919-46c8-541b-97e0-f034d150384c
+DTSTAMP:20261225T092736Z
+SUMMARY:Prvý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20311225
+DTEND;VALUE=DATE:20311226
+END:VEVENT
+BEGIN:VEVENT
+UID:2e2a2d15-7c90-55a2-b465-aa5cd3a7f3ea
+DTSTAMP:20261225T092736Z
+SUMMARY:Druhý sviatok vianočný
+CATEGORIES:Slovenské sviatky
+DESCRIPTION:Deň pracovného pokoja.
+DTSTART;VALUE=DATE:20311226
+DTEND;VALUE=DATE:20311227
+END:VEVENT
+BEGIN:VEVENT
+UID:6c437c7a-1d23-58e5-b3f1-109835adac25
+DTSTAMP:20261225T092736Z
+SUMMARY:🌙 Spln
+CATEGORIES:Mesačné fázy
+DESCRIPTION:Presný astronomický okamih fázy Mesiaca\; zobrazenie podľa
+  časového pásma kalendára.
+DTSTART:20311228T173302Z
+DTEND:20311228T180302Z
+END:VEVENT
+BEGIN:VEVENT
+UID:22f72dfc-ce48-599a-b5e3-eb723f9da548
+DTSTAMP:20261225T092736Z
+SUMMARY:Deň vyhlásenia Slovenska za samostatnú cirkevnú provinciu
+CATEGORIES:Pamätné dni
+DESCRIPTION:Pamätný deň Slovenskej republiky\; nie je automaticky dňom
+  pracovného pokoja.
+DTSTART;VALUE=DATE:20311230
+DTEND;VALUE=DATE:20311231
 END:VEVENT
 END:VCALENDAR

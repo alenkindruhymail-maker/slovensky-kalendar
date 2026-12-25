@@ -126,7 +126,6 @@ def folk_traditions(year, items):
     fixed(12,4,"Sv. Barbora – barborky","Vetvičky čerešne sa dávali do vody; ak do Vianoc rozkvitli, považovalo sa to za priaznivé znamenie.")
     fixed(12,6,"Sv. Mikuláš","Mikuláš v sprievode anjela a čerta navštevoval deti; súčasťou boli dary, piesne a mravné napomínanie.")
     fixed(12,13,"Sv. Lucia – lucijské obchôdzky","Bielo odeté Lucie navštevovali domácnosti; husacím perím symbolicky vymetali nečistotu a choroby. Používal sa cesnak a ďalšie ochranné praktiky.")
-    fixed(12,21,"Sv. Tomáš","Zimný sezónny medzník, s ktorým sa v niektorých tradíciách spájali ochranné zvyky a obmedzenia domácich prác.")
     fixed(12,24,"Štedrý deň – ochranné a prosperitné zvyky","Pod stôl sa dávala slama; med a cesnak symbolizovali zdravie a ochranu, mince a jedlá hojnosť. Jablká a orechy slúžili na veštenie; časť jedla sa dávala aj zvieratám.")
     fixed(12,25,"Božie narodenie","Vianočná slávnosť sprevádzaná rodinným jedlom a tradičnými obmedzeniami práce.")
     fixed(12,26,"Sv. Štefan – návštevy a koledovanie","Deň návštev príbuzných, spevu, tanca a spoločenských stretnutí.")

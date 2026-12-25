@@ -224,16 +224,16 @@ def main():
         _, longitude, _ = apparent_sun.frame_latlon(ecliptic_frame)
         return (longitude.degrees // 30).astype(int)
     zodiac_index.step_days = 5
-    zodiac_names_sk = ["Kozorožca", "Vodnára", "Rýb", "Barana", "Býka", "Blížencov",
-                       "Raka", "Leva", "Panny", "Váh", "Škorpióna", "Strelca"]
+    zodiac_names_en = ["Capricorn", "Aquarius", "Pisces", "Aries", "Taurus", "Gemini",
+                       "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius"]
     zodiac_times, zodiac_values = almanac.find_discrete(start, end, zodiac_index)
     for t, sign_index in zip(zodiac_times, zodiac_values):
         instant = t.utc_datetime().replace(tzinfo=UTC)
         sign = int(sign_index)
-        title = ("Slnko vstupuje do Barana – koniec znamenia Rýb" if sign == 3
-                 else "Slnko vstupuje do znamenia " + zodiac_names_sk[sign])
-        add_instant(items, instant, title, "Tropický zverokruh",
-                    "Začiatok znamenia v tropickom zverokruhu podľa zdanlivej ekliptickej dĺžky Slnka. Znamenia sú rovnomerné úseky po 30°. Vstup Slnka do Barana zároveň označuje koniec znamenia Rýb; tento prechod nastáva okolo marcovej rovnodennosti. Presný okamih je zobrazený v miestnom čase kalendára.")
+        title = ("Sun enters Aries – end of Pisces" if sign == 3
+                 else "Sun enters " + zodiac_names_en[sign])
+        add_instant(items, instant, title, "Zodiac transitions",
+                    "Start of a sign in the tropical zodiac, determined by the Sun's apparent ecliptic longitude. Signs are equal 30-degree sectors. The Sun's entry into Aries also marks the end of Pisces, around the March equinox. Exact time is shown in the calendar's local time zone.")
 
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Slovensko a Mesiac//SK",
              "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Slovensko a Mesiac",

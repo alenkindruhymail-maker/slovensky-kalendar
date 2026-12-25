@@ -35,6 +35,37 @@ def add_day(items, day, title, category, description=""):
 def add_instant(items, instant, title, category, description=""):
     items.append(("instant", instant.astimezone(UTC), title, category, description))
 
+
+def merge_official_days_with_traditions(items):
+    """Combine same-date folk traditions with official holidays or observance days."""
+    official_categories = {"Slovenské sviatky", "Kresťanské sviatky", "Pamätné dni"}
+    grouped = {}
+    untouched = []
+    for event in items:
+        if event[0] == "day":
+            grouped.setdefault(event[1], []).append(event)
+        else:
+            untouched.append(event)
+
+    merged = []
+    for day, events in grouped.items():
+        folk = [event for event in events if event[3] == "Ľudové tradície"]
+        official = [event for event in events if event[3] in official_categories]
+        if folk and official:
+            selected = official + folk
+            titles = list(dict.fromkeys(event[2] for event in selected))
+            categories = list(dict.fromkeys(event[3] for event in selected))
+            descriptions = []
+            for event in selected:
+                label = "Oficiálny sviatok alebo pamätný deň" if event in official else "Ľudová tradícia"
+                descriptions.append(f"{label} – {event[2]}: {event[4]}")
+            merged.append(("day", day, " / ".join(titles),
+                           ", ".join(categories), "\\n\\n".join(descriptions)))
+            untouched.extend(event for event in events if event not in selected)
+        else:
+            untouched.extend(events)
+    items[:] = untouched + merged
+
 def slovak_holidays(year, items):
     # Act No. 241/1993 Coll., as amended; recurring rules applicable from 2027.
     fixed = [
@@ -215,6 +246,8 @@ def main():
                  else "Sun enters " + zodiac_names_en[sign])
         add_instant(items, instant, title, "Zodiac transitions",
                     "Start of a sign in the tropical zodiac, determined by the Sun's apparent ecliptic longitude. Signs are equal 30-degree sectors. The Sun's entry into Aries also marks the end of Pisces, around the March equinox. Exact time is shown in the calendar's local time zone.")
+
+    merge_official_days_with_traditions(items)
 
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Slovensko a Mesiac//SK",
              "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Slovensko a Mesiac",

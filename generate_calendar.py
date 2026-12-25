@@ -156,6 +156,7 @@ def folk_traditions(year, items):
     fixed(12,31,"Silvester – ukončenie roka","Záver roka sprevádzali hostiny, ochranné domáce zvyky a predpovede pre nasledujúci rok.")
 
     add_period(items,date(year,1,6),shrove+timedelta(days=1),"Fašiangy – obdobie veselíc a obchôdzok","Ľudové tradície","Obdobie od Troch kráľov do Popolcovej stredy. Konali sa plesy, zábavy, svadby, hostiny a maškarné obchôdzky. V Kubrej sú doložené fašánkové perá. Termíny súčasných podujatí sa určujú osobitne. "+regional)
+    add_day(items,date(year,8,1),"Žatva, dožinky a posledný snop","Ľudové tradície","Žatva bola obdobím spoločného zberu obilia; po jej ukončení sa konali dožinkové oslavy, pri ktorých sa odovzdával dožinkový veniec hospodárovi. Posledný snop sa odkladal ako symbol úrody a budúcej plodnosti. V kalendári je použitý 1. august ako orientačný dátum; práce a oslavy sa v skutočnosti konali približne od júla do septembra podľa regiónu, počasia a dozrievania úrody. Nejde o pevný historický dátum.")
     add_day(items,shrove-timedelta(days=2),"Fašiangová nedeľa","Ľudové tradície","Vrchol fašiangových osláv s tancom a veselím. V Kubrej je doložená výroba ozdobných fašánkových pier. "+regional)
     add_day(items,shrove,"Fašiangový utorok – pochovávanie basy","Ľudové tradície","Záverečný fašiangový deň; symbolické pochovávanie basy označovalo koniec tanca a začiatok pôstneho obdobia. "+regional)
     add_day(items,shrove+timedelta(days=1),"Popolcová streda","Ľudové tradície","Začiatok pôstu a koniec fašiangového obdobia.")
@@ -168,19 +169,6 @@ def folk_traditions(year, items):
     add_day(items,easter+timedelta(days=1),"Veľkonočný pondelok – šibačka a oblievačka","Ľudové tradície","Šibačka zdobenými vŕbovými prútmi a oblievačka vodou symbolizovali zdravie, vitalitu, obnovu a plodnosť.")
     add_day(items,easter+timedelta(days=49),"Turíce – Svätodušné sviatky","Ľudové tradície","Turíce pripadajú na 49. deň po Veľkej noci. Domy, brány a verejné priestory sa zdobili čerstvou zeleňou; staršie zvyky zahŕňali sprievody, spev, tanec a hostiny.")
 
-    add_period(items,date(year,1,6),date(year,3,1),"Priadky – zimné priadky","Ľudové tradície","Ženy sa stretávali pri pradení vlny alebo ľanu; prácu sprevádzali piesne, rozprávanie, dvorenie a spoločenský život. Orientačné obdobie, nie pevný termín.")
-    add_period(items,date(year,3,1),date(year,6,1),"Jarná orba a sejba","Ľudové tradície","Začiatok jarných poľných prác sprevádzali pozorovania počasia, pracovné piesne a ochranné obyčaje. Orientačné sezónne obdobie.")
-    add_period(items,date(year,6,1),date(year,8,1),"Kosenie sena","Ľudové tradície","Spoločné kosenie a sušenie sena sprevádzali pracovné piesne a sezónne zvyky. Orientačné letné obdobie.")
-    add_period(items,date(year,6,1),date(year,7,1),"Zber liečivých bylín","Ľudové tradície","Zbierali sa liečivé a ochranné rastliny, osobitne v období okolo svätojánskej noci. Orientačné obdobie; miestne termíny záviseli od rastlín a počasia.")
-    add_period(items,date(year,8,1),date(year,10,1),"Žatva","Ľudové tradície","Žatva zahŕňala spoločné kosenie obilia, poľné piesne a zhromažďovanie posledných snopov. Orientačné obdobie; termín závisel od úrody a počasia.")
-    add_period(items,date(year,8,1),date(year,10,1),"Dožinky – ďakovanie za úrodu","Ľudové tradície","Z obilia sa uplietol dožinkový veniec, ktorý sa v sprievode odovzdával hospodárovi; nasledovalo pohostenie, spev a tanec. Orientačné obdobie, nie pevný dátum.")
-    add_period(items,date(year,8,1),date(year,10,1),"Posledný snop","Ľudové tradície","Posledný snop sa symbolicky odlišoval od ostatného obilia a spájal sa s plodnosťou a nádejou na hojnú úrodu v ďalšom roku. Orientačné obdobie.")
-    add_period(items,date(year,9,1),date(year,11,1),"Hody – dedinské a farské odpusty","Ľudové tradície","Termín hodov sa odvíja od patróna kostola a líši sa podľa obce alebo farnosti. Zvyčajne zahŕňali slávnostné jedlá, návštevy, hudbu a tanec. Ide iba o orientačné obdobie; presný dátum treba nastaviť pre konkrétnu obec.")
-    add_period(items,date(year,9,1),date(year,11,1),"Oberačky – oberanie hrozna","Ľudové tradície","Zber hrozna a spoločné oslavy v oblastiach s vinohradníckou tradíciou. Orientačné jesenné obdobie; termín závisí od lokality a úrody.")
-    add_period(items,date(year,10,15),date(year,11,1),"Priadky – jesenné priadky","Ľudové tradície","Komunitné stretnutia pri pradení a textilnej práci; sprevádzali ich piesne, príbehy a spoločenský život. Orientačné obdobie druhej polovice októbra.")
-    add_period(items,date(year,10,1),date(year,12,1),"Driapanie peria","Ľudové tradície","Ženy sa stretávali pri driapaní peria; prácu sprevádzali piesne, rozprávanie, žarty a spoločenský život. Orientačné jesenné obdobie.")
-    add_period(items,date(year,12,13),date(year,12,25),"Lucijské dni – dvanásťdňové pranostiky","Ľudové tradície","Dvanásť dní od Lucie do Štedrého dňa sa v ľudovej meteorológii spájalo s dvanástimi mesiacmi nasledujúceho roka; počasie jednotlivých dní sa vykladalo ako predpoveď. Ľudová pranostika, nie vedecká predpoveď.")
-    add_period(items,date(year,10,1),date(year+1,3,1),"Páračky a zimné domáce stretnutia","Ľudové tradície","Spoločná domáca práca a stretnutia počas chladnej časti roka; sprevádzali ich piesne, rozprávanie a ústna tradícia. Orientačné obdobie neskorej jesene a zimy.")
 
 def fold_ical_line(line):
     out, current = [], ""

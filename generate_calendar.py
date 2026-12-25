@@ -198,14 +198,16 @@ def main():
     start = ts.from_datetime(datetime(first_year, 1, 1, tzinfo=UTC))
     end = ts.from_datetime(datetime(last_year + 1, 1, 1, tzinfo=UTC))
 
-    phase_names = ["Nov", "Prvá štvrť", "Spln", "Posledná štvrť"]
+    phase_names = {0: "Nov", 2: "Spln"}
     phase_times, phase_values = almanac.find_discrete(start, end, almanac.moon_phases(eph))
     for t, phase in zip(phase_times, phase_values):
+        if int(phase) not in phase_names:
+            continue
         instant = t.utc_datetime().replace(tzinfo=UTC)
         local_day = instant.astimezone(LOCAL).date()
         if first_year <= local_day.year <= last_year:
             add_instant(items, instant, "🌙 " + phase_names[int(phase)], "Mesačné fázy",
-                        "Presný astronomický okamih fázy Mesiaca; zobrazenie podľa časového pásma kalendára.")
+                        "Presný astronomický okamih novu alebo splnu; čas je uvedený podľa časového pásma kalendára.")
 
     season_names = ["Jarná rovnodennosť", "Letný slnovrat", "Jesenná rovnodennosť", "Zimný slnovrat"]
     season_times, season_values = almanac.find_discrete(start, end, almanac.seasons(eph))
@@ -222,14 +224,16 @@ def main():
         _, longitude, _ = apparent_sun.frame_latlon(ecliptic_frame)
         return (longitude.degrees // 30).astype(int)
     zodiac_index.step_days = 5
-    zodiac_names_en = ["Capricorn", "Aquarius", "Pisces", "Aries", "Taurus", "Gemini",
-                       "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius"]
+    zodiac_names_sk = ["Kozorožca", "Vodnára", "Rýb", "Barana", "Býka", "Blížencov",
+                       "Raka", "Leva", "Panny", "Váh", "Škorpióna", "Strelca"]
     zodiac_times, zodiac_values = almanac.find_discrete(start, end, zodiac_index)
     for t, sign_index in zip(zodiac_times, zodiac_values):
         instant = t.utc_datetime().replace(tzinfo=UTC)
-        add_instant(items, instant, "Sun enters " + zodiac_names_en[int(sign_index)],
-                    "Zodiac transitions",
-                    "Exact tropical zodiac ingress: the Sun enters this sign by ecliptic longitude.")
+        sign = int(sign_index)
+        title = ("Slnko vstupuje do Barana – koniec znamenia Rýb" if sign == 3
+                 else "Slnko vstupuje do znamenia " + zodiac_names_sk[sign])
+        add_instant(items, instant, title, "Tropický zverokruh",
+                    "Začiatok znamenia v tropickom zverokruhu podľa zdanlivej ekliptickej dĺžky Slnka. Znamenia sú rovnomerné úseky po 30°. Vstup Slnka do Barana zároveň označuje koniec znamenia Rýb; tento prechod nastáva okolo marcovej rovnodennosti. Presný okamih je zobrazený v miestnom čase kalendára.")
 
     lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Slovensko a Mesiac//SK",
              "CALSCALE:GREGORIAN", "METHOD:PUBLISH", "X-WR-CALNAME:Slovensko a Mesiac",

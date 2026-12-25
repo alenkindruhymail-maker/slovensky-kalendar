@@ -223,8 +223,9 @@ def main():
     season_times, season_values = almanac.find_discrete(start, end, almanac.seasons(eph))
     for t, season in zip(season_times, season_values):
         instant = t.utc_datetime().replace(tzinfo=UTC)
-        add_instant(items, instant, season_names[int(season)], "Ročné obdobia",
-                    "Astronomický začiatok ročného obdobia; presný okamih.")
+        local_day = instant.astimezone(LOCAL).date()
+        add_day(items, local_day, season_names[int(season)], "Ročné obdobia",
+                "Astronomický začiatok ročného obdobia. Záznam je celodenný; dátum je určený podľa miestneho času v Bratislave.")
 
     sun = eph["sun"]
     earth = eph["earth"]

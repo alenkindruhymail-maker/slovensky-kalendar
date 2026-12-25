@@ -267,13 +267,14 @@ def main():
         # before assigning the twelve tropical zodiac sectors.
         return ((longitude.degrees % 360.0) // 30).astype(int)
     zodiac_index.step_days = 5
-    zodiac_names_en = ["Capricorn", "Aquarius", "Pisces", "Aries", "Taurus", "Gemini",
-                       "Cancer", "Leo", "Virgo", "Libra", "Scorpio", "Sagittarius"]
+    # Ecliptic longitude is measured from 0° Aries, so index 0 must be Aries.
+    zodiac_names_en = ["Aries", "Taurus", "Gemini", "Cancer", "Leo", "Virgo",
+                       "Libra", "Scorpio", "Sagittarius", "Capricorn", "Aquarius", "Pisces"]
     zodiac_times, zodiac_values = almanac.find_discrete(start, end, zodiac_index)
     for t, sign_index in zip(zodiac_times, zodiac_values):
         instant = t.utc_datetime().replace(tzinfo=UTC)
         sign = int(sign_index)
-        title = ("Sun enters Aries – end of Pisces" if sign == 3
+        title = ("Sun enters Aries – end of Pisces" if sign == 0
                  else "Sun enters " + zodiac_names_en[sign])
         add_instant(items, instant, title, "Zodiac transitions",
                     "Start of a sign in the tropical zodiac, determined by the Sun's apparent ecliptic longitude. Signs are equal 30-degree sectors. The Sun's entry into Aries also marks the end of Pisces, around the March equinox. Exact time is shown in the calendar's local time zone.")

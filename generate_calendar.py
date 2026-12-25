@@ -60,7 +60,7 @@ def merge_official_days_with_traditions(items):
                 label = "Oficiálny sviatok alebo pamätný deň" if event in official else "Ľudová tradícia"
                 descriptions.append(f"{label} – {event[2]}: {event[4]}")
             merged.append(("day", day, " / ".join(titles),
-                           ", ".join(categories), "\\n\\n".join(descriptions)))
+                           ", ".join(categories), "\n\n".join(descriptions)))
             untouched.extend(event for event in events if event not in selected)
         else:
             untouched.extend(events)

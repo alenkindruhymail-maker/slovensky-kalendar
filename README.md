@@ -3,6 +3,7 @@
 Tento repozitár generuje verejný iCalendar (`.ics`) feed pre Slovensko:
 - štátne sviatky a dni pracovného pokoja,
 - pamätné dni,
+- slovenské ľudové tradície (pevné, pohyblivé a sezónne udalosti) s krátkymi opismi a poznámkami o geografickom rozsahu,
 - presné fázy Mesiaca (nov, prvá štvrť, spln, posledná štvrť),
 - astronomické rovnodennosti a slnovraty,
 - začiatky tropických astrologických znamení (názvy udalostí v angličtine).
@@ -27,6 +28,6 @@ GitHub Actions regeneruje feed prvý deň každého mesiaca. Aktualizácia zobra
 
 Zoznam zákonných sviatkov a pamätných dní je v `generate_calendar.py` a má byť kontrolovaný voči aktuálnemu zneniu zákona č. 241/1993 Z. z. na Slov-Lex. Pamätné dni automaticky neznamenajú deň pracovného pokoja. Pre rok 2026 sa pri 8. máji a 15. septembri uvádza výnimka podľa § 4b.
 
-Meniny zatiaľ nie sú zahrnuté. Názvy udalostí pri prechodoch znamení zverokruhu sú v angličtine; ostatné udalosti sú v slovenčine.
+Ľudové tradície sú označené kategóriou „Ľudové tradície“; sezónne obdobia sú orientačné a historické zvyky nie sú automaticky prezentované ako súčasné verejné podujatia. Meniny zatiaľ nie sú zahrnuté. Názvy udalostí pri prechodoch znamení zverokruhu sú v angličtine; ostatné udalosti sú v slovenčine.
 
 **Upozornenie:** Verejný GitHub Pages feed je verejne dostupný; nevkladajte do repozitára osobné udalosti ani súkromné údaje. GitHub Actions scheduled workflows môžu byť pri vysokej záťaži oneskorené.
